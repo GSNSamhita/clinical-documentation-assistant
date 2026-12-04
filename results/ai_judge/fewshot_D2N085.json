@@ -1,0 +1,14 @@
+{
+  "encounter_id": "D2N085",
+  "method": "fewshot",
+  "model": "claude-opus-5-5",
+  "mistakes": [
+    {
+      "kind": "made_up",
+      "where": "subjective",
+      "draft_says": "He denies fever and chills.",
+      "conversation_says": "Doctor asked 'any nausea vomiting any fever chills'; patient answered only 'i feel nauseated but i'm not vomiting'. Fever and chills were never addressed.",
+      "worry": "medium"
+    }
+  ]
+}

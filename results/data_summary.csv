@@ -1,0 +1,3 @@
+split,conversations,avg_dialogue_words,avg_note_words,max_dialogue_words,notes_with_separate_A_and_P,problems_found
+train,67,1301,421,3050,32,0
+valid,20,1221,431,1789,12,0

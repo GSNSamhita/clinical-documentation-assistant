@@ -1,0 +1,107 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Ms. Thompson is a 43-year-old female who presents with right knee pain.",
+      "quote": "ms. thompson is a 43 year old female here for right knee pain"
+    },
+    {
+      "section": "S",
+      "text": "She was on a ladder changing a light bulb, stumbled, and twisted her knee while trying to catch her fall.",
+      "quote": "i was up on a ladder and i kinda had a little bit of a stumble and kinda twisted my knee as i was trying to catch my fall"
+    },
+    {
+      "section": "S",
+      "text": "The injury occurred yesterday.",
+      "quote": "it was yesterday"
+    },
+    {
+      "section": "S",
+      "text": "She reports no other injuries; it is only the knee.",
+      "quote": "it just seems to be the knee"
+    },
+    {
+      "section": "S",
+      "text": "The pain is on the inside of the knee.",
+      "quote": "it hurts like in , in , in the inside of my knee"
+    },
+    {
+      "section": "S",
+      "text": "She has been using ice and taking ibuprofen, which have not helped much.",
+      "quote": "i have been putting ice on it , uh , and i've been taking ibuprofen , but it does n't seem to help much"
+    },
+    {
+      "section": "S",
+      "text": "Past medical history includes atrial fibrillation, for which she takes digoxin.",
+      "quote": "uh , afib . ... uh , digoxin ?"
+    },
+    {
+      "section": "S",
+      "text": "Past surgical history includes a nose job.",
+      "quote": "i have had a nose job"
+    },
+    {
+      "section": "O",
+      "text": "Examination shows tenderness over the medial portion of the knee, over the medial meniscus area.",
+      "quote": "you do have some tenderness over the medial portion of your knee over the medial meniscus area"
+    },
+    {
+      "section": "O",
+      "text": "Knee flexion is painful, and twisting is very painful.",
+      "quote": "yes , that hurts . ... that hurts a lot ."
+    },
+    {
+      "section": "O",
+      "text": "There is a little tenderness with valgus stress.",
+      "quote": "a little bit of tenderness when i flex your , uh , when i , uh , uh , do some valgus stressing on your , on your leg"
+    },
+    {
+      "section": "O",
+      "text": "Sensation is normal, and she has no calf pain.",
+      "quote": "um , you have normal sensation"
+    },
+    {
+      "section": "O",
+      "text": "X-ray of the knee shows no fracture or dislocation and a little bit of fluid. Alignment otherwise appears proper.",
+      "quote": "there's a little bit of , uh , fluid , uh , but there is no , uh , there's no , um , fracture or there's no dislocation"
+    },
+    {
+      "section": "A",
+      "text": "Probable acute medial meniscus sprain or strain.",
+      "quote": "i think you have probably an acute medial meniscus sprain right now or strain"
+    },
+    {
+      "section": "P",
+      "text": "Place the patient in a knee brace.",
+      "quote": "my recommendation would be to put you in a knee brace"
+    },
+    {
+      "section": "P",
+      "text": "She will use crutches temporarily for the next couple of days.",
+      "quote": "have you use some crutches temporarily for the next couple days"
+    },
+    {
+      "section": "P",
+      "text": "Prescribe Motrin 800 mg about every six hours with food, with a two week supply.",
+      "quote": "give you some motrin , 800 milligrams . uh , you can take it about every six hours , uh , with food . uh , and we'll give you about a two week supply"
+    },
+    {
+      "section": "P",
+      "text": "Follow up in about a week, with an MRI at that time if she is not better.",
+      "quote": "come back in about a week and see how you're doing , and if it's not better , we'll get an mri at that time"
+    }
+  ],
+  "not_stated": [
+    "allergies",
+    "full medication list beyond digoxin and ibuprofen",
+    "vital signs",
+    "swelling, bruising, locking or giving way of the knee",
+    "weight-bearing or walking ability",
+    "other ligament or special tests",
+    "laterality discrepancy: the visit was for the right knee but the doctor referred to the x-ray as of the left knee",
+    "doctor said she fell a couple days ago, while the patient said yesterday",
+    "number of x-ray views",
+    "work or activity restrictions",
+    "social history"
+  ]
+}

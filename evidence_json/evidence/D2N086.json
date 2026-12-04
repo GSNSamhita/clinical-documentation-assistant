@@ -1,0 +1,145 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Nicholas was sent by his PCP for a nonhealing foot ulcer on the right foot.",
+      "quote": "your pcp looks like he sent you over for a nonhealing foot ulcer on your right foot"
+    },
+    {
+      "section": "S",
+      "text": "He reports about six weeks of symptoms.",
+      "quote": "i've had the boot for about six weeks"
+    },
+    {
+      "section": "S",
+      "text": "He first noticed burning and stinging and a blister on the pad of the bottom of his foot around the heel after putting on shoes that were a little too tight.",
+      "quote": "i first noticed it when i put on a pair of shoes that were little bit too tight i felt some burning and some stinging and looked down and saw a blister"
+    },
+    {
+      "section": "S",
+      "text": "The blister became unroofed, with thick, soft, mushy skin underneath, a bad smell and yellow drainage.",
+      "quote": "underneath it was just this really thick soft mushy skin that had a bad smell with some yellow drainage"
+    },
+    {
+      "section": "S",
+      "text": "His PCP started antibiotics about six days ago, and he is on day six or seven of a ten-day supply.",
+      "quote": "he started me on some antibiotics about six days ago ... i think he called in ten days' worth and i'm on day six or seven right now"
+    },
+    {
+      "section": "S",
+      "text": "He had no nausea or vomiting. His wife measured a temperature of about 99.7, and he had chills one night that needed an extra blanket.",
+      "quote": "i never had any nausea or vomiting but my wife checked my temperature it was about ninety nine point seven and then at one point i had to put on an extra blanket in bed because i had some chills"
+    },
+    {
+      "section": "S",
+      "text": "The foot felt better when the antibiotics were started, but the skin around the outside of the wound has now turned black.",
+      "quote": "when i started the antibiotics it started to feel pretty good but we've now noticed that it has turned black around the outside of the wound"
+    },
+    {
+      "section": "S",
+      "text": "He has cramping in the calf muscle and a red streak up the front of the ankle along the inside of the calf that is very hot.",
+      "quote": "i'm getting some cramping in my calf muscle as well and so there was a red streak also that was coming up the front part of my my ankle along the inside portion of my calf muscle and it's super super hot"
+    },
+    {
+      "section": "S",
+      "text": "The pain was initially stinging but is now throbbing, like a fire poker in the bottom of the foot. The inside of the calf is hard, and pressing on it hurts up to the knee.",
+      "quote": "it's it's really like throbbing it's almost like there is a fire poker in the bottom of my foot now and then the inside of my calf muscle is really hard"
+    },
+    {
+      "section": "S",
+      "text": "He has had a lot of coughing for the last two days and difficulty catching his breath when walking around the house.",
+      "quote": "i've been coughing a lot the last two days and then i've noticed that i've had like difficult time catching my breath when i'm walking around the house"
+    },
+    {
+      "section": "S",
+      "text": "He is diabetic with diabetic neuropathy. His A1c is 6.7 and has been for about two years. He was previously on an insulin pump.",
+      "quote": "my a1c is six point seven it's pretty well controlled ... i used to be on an insulin pump"
+    },
+    {
+      "section": "S",
+      "text": "He checks his sugars two or three times a day. Over the last two weeks they have trended in the 300s to 400s, with one spike to about 500 or 600.",
+      "quote": "i check two or three times a day if i feel weird i'll check it again but i noticed my sugars have probably been trending in the three to four hundreds the last two weeks and then i had one spike at one point at like five or six hundred"
+    },
+    {
+      "section": "S",
+      "text": "He got a new pair of diabetic shoes and inserts and went hiking on about the third or fourth day. He thinks he went too far, which may have caused the wound.",
+      "quote": "i did go hiking about the third or fourth day and i think that might be what caused it as i just went too far when we were hiking"
+    },
+    {
+      "section": "O",
+      "text": "Vital signs look good, but a slight fever is noted.",
+      "quote": "i do recognize a slight fever however your vitals themselves look good"
+    },
+    {
+      "section": "O",
+      "text": "Foot exam shows a necrotic wound on the heel, approximately 2 x 2 cm, with sloughing of tissue, cellulitis and erythema around the area.",
+      "quote": "the necrotic wound on your heel as you mentioned it is present it's approximately two by two centimeters i i do recognize the sloughing of the of the tissue as well as what looks like cellulitis around the area as well as erythemia"
+    },
+    {
+      "section": "O",
+      "text": "Odor is present, and there is no bony exposure.",
+      "quote": "i do also smell the odor you are correct ... i do not appreciate any bony exposure"
+    },
+    {
+      "section": "O",
+      "text": "Femoral and popliteal pulses are palpable bilaterally. Dorsalis pedis and posterior tibial pulses are not palpable but are present by Doppler.",
+      "quote": "i do have bilateral palpable pulses femorally and popliteal pulses are present however i do n't recognize a palpable pulse dorsalis pedis or posterior tibial however i did use the doppler and they are present via doppler"
+    },
+    {
+      "section": "O",
+      "text": "The patient does not feel pressure on the wound itself.",
+      "quote": "i do n't feel that right there"
+    },
+    {
+      "section": "O",
+      "text": "Right foot x-ray shows no evidence of osteomyelitis.",
+      "quote": "i do n't see any evidence of osteomyelitis meaning that there is no infection of the bone"
+    },
+    {
+      "section": "A",
+      "text": "Nonhealing diabetic foot ulcer of the right heel.",
+      "quote": "my assessment and plan for this nonhealing diabetic foot ulcer"
+    },
+    {
+      "section": "A",
+      "text": "The doctor is concerned about the redness moving up the leg and the swelling and pain in the calf.",
+      "quote": "i am concerned about the redness that's moving up your leg as well as this the the swelling and pain that you have in your calf"
+    },
+    {
+      "section": "P",
+      "text": "Order a test to check blood supply to the wound.",
+      "quote": "i'm going to order a test to check blood supply for this wound"
+    },
+    {
+      "section": "P",
+      "text": "Debridement will be done in the office today, and a wound culture will be obtained.",
+      "quote": "i'm going to do a debridement today in the office we may have to look at we are going to do a culture"
+    },
+    {
+      "section": "P",
+      "text": "Continue the antibiotics started by the PCP for a ten to twelve day course. Antibiotics may be changed or added once the culture results are back.",
+      "quote": "we're gon na go ahead and continue your antibiotics therapy that your pcp put you on i do want to get the culture back and then we'll make the determination as far as additional or changing that antibiotic therapy"
+    },
+    {
+      "section": "P",
+      "text": "Monitor closely and see the patient again in seven days.",
+      "quote": "we're gon na monitor this very closely i wan na see you again in seven days"
+    },
+    {
+      "section": "P",
+      "text": "Follow up with the endocrinologist to keep hemoglobin A1c below seven, and monitor blood sugars closely while on antibiotics and possibly other medications.",
+      "quote": "i do want you to follow up with your endocrinologist and make sure that we do continue to keep your hemoglobin a1c below seven and we're gon na need to closely monitor your blood sugars"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full current medication list and doses, including the name of the antibiotic",
+    "Past medical and surgical history other than diabetes and neuropathy",
+    "Specific vital sign values",
+    "Evaluation or plan for the new cough and shortness of breath",
+    "Specific work-up for the calf pain and swelling, such as a DVT study",
+    "Name of the blood supply test ordered",
+    "Wound care or offloading instructions",
+    "Social history such as tobacco and alcohol use"
+  ]
+}

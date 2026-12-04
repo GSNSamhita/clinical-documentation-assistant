@@ -1,0 +1,143 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Richard presents with a tick bite around the knee. It has been present for over a week and burns, which he finds quite annoying.",
+      "quote": "i've got a tick bite around my knee and and it's been it's been over a week and and just it just burns and just quite annoying"
+    },
+    {
+      "section": "S",
+      "text": "The area feels warm. He reports no fever or chills.",
+      "quote": "i have not at this point it just feels warm on that spot"
+    },
+    {
+      "section": "S",
+      "text": "He has no other joint pain beyond his typical arthritic pain.",
+      "quote": "nothing other than my typical arthritic pain"
+    },
+    {
+      "section": "S",
+      "text": "He spends time in the woods and in the yard, and he went hunting a couple of weeks ago.",
+      "quote": "i do get out in the woods and i do spend a lot of time out in the yard ... i did go hunting not long ago couple of weeks ago"
+    },
+    {
+      "section": "S",
+      "text": "He has no difficulty moving the knee and no problems walking.",
+      "quote": "not at this time no"
+    },
+    {
+      "section": "S",
+      "text": "He had many tick bites when he was younger. He has never been diagnosed with Lyme disease.",
+      "quote": "i used to get a lot of them because i spent a lot of time out of the woods ... i have not"
+    },
+    {
+      "section": "S",
+      "text": "Since the tick bite he has had a headache and has generally not felt well. He reports no cough, shortness of breath or dizziness.",
+      "quote": "no just really just kind of a a headache just generally do n't feel well"
+    },
+    {
+      "section": "S",
+      "text": "For hypertension, he checks his blood pressure at home periodically and feels it is doing okay. He takes lisinopril, which works well, and he is not aware of any side effects.",
+      "quote": "blood pressure seems to be doing okay the lisinopril works well"
+    },
+    {
+      "section": "S",
+      "text": "For diabetes, he watches what he eats. He takes metformin not every day but most of the time. He tries to check his blood sugars, which run around 120.",
+      "quote": "not everyday but most of the time ... it seems to be you know one twenty"
+    },
+    {
+      "section": "S",
+      "text": "He asks whether metformin can cause kidney problems.",
+      "quote": "i've been told that metformin can possibly cause some kidney issues"
+    },
+    {
+      "section": "O",
+      "text": "Blood pressure is about 122/70, heart rate is 67, and temperature is 98.4, which is normal.",
+      "quote": "your blood pressure's about one twenty two over seventy right now which is right where we want it your heart rate is nice and slow at sixty seven"
+    },
+    {
+      "section": "O",
+      "text": "Temperature is 98.4 with no fever.",
+      "quote": "you have a normal temperature at ninety eight . four which is really good"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows regular rate and rhythm with no murmur, rub or gallop.",
+      "quote": "your heart is in a nice regular rate and rhythm i do n't appreciate any murmur rub or gallop"
+    },
+    {
+      "section": "O",
+      "text": "Lungs are clear to auscultation bilaterally.",
+      "quote": "your lungs are nice and clear to auscultation bilaterally"
+    },
+    {
+      "section": "O",
+      "text": "Right knee exam shows erythema and edema, with an area of fluctuance over the right patella.",
+      "quote": "on your right knee exam i do appreciate some erythema and edema as well as an area of fluctuance over your right patella"
+    },
+    {
+      "section": "O",
+      "text": "There is pain to palpation of the right anterior knee. Range of motion of the right knee is full.",
+      "quote": "there is pain to palpation of the right anterior knee ... there is full range of motion of the right knee"
+    },
+    {
+      "section": "O",
+      "text": "Skin exam shows a bull's-eye rash over the right knee.",
+      "quote": "on skin examination there is evidence of a bull's-eye rash over the right knee"
+    },
+    {
+      "section": "O",
+      "text": "Kidney function was checked about two months ago and was normal.",
+      "quote": "i checked it about two months ago and it looks pretty good it looks pretty normal"
+    },
+    {
+      "section": "A",
+      "text": "Tick bite of the right knee with a bull's-eye rash. There is concern for Lyme disease.",
+      "quote": "my concern is that you might have lyme disease based on the presentation of your right knee"
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, with the patient doing well on lisinopril.",
+      "quote": "for your second problem of your hypertension you know i think you're doing a really good job"
+    },
+    {
+      "section": "A",
+      "text": "Diabetes, with blood sugars running in the 120s. No medication adjustment is needed at this time.",
+      "quote": "since your blood sugars are running in the one twenties i do n't think we need to make any adjustments"
+    },
+    {
+      "section": "P",
+      "text": "Start doxycycline 100 mg twice a day for about three weeks.",
+      "quote": "i'm gon na go ahead and start you on doxycycline one hundred milligrams twice a day"
+    },
+    {
+      "section": "P",
+      "text": "Order a Lyme titer and a Western blot. The aim is to avoid intravenous antibiotics, and we will see how he does on oral treatment.",
+      "quote": "i'm also gon na go ahead and send a lyme titer as well as a western blot"
+    },
+    {
+      "section": "P",
+      "text": "For hypertension, continue lisinopril 20 mg once a day and order a lipid panel.",
+      "quote": "let's go ahead and continue you on the lisinopril twenty milligrams once a day and i wan na just go ahead and order a lipid panel"
+    },
+    {
+      "section": "P",
+      "text": "For diabetes, order a hemoglobin A1c and continue metformin 1000 mg twice a day.",
+      "quote": "i wan na just go ahead and order a hemoglobin a1c and continue you on the metformin one thousand milligrams twice a day"
+    },
+    {
+      "section": "P",
+      "text": "Order a basic metabolic panel to make sure kidney function is stable.",
+      "quote": "i can go ahead and order a a basic metabolic panel just to make sure that your kidney function is stable"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Complete medication list (arthritis treatment not specified)",
+    "Past medical and surgical history details",
+    "Whether the tick was found or removed, and the tick exposure date",
+    "Specific follow-up interval or return precautions",
+    "Social history such as smoking or alcohol",
+    "Family history"
+  ]
+}

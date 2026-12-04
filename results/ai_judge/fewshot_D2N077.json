@@ -1,0 +1,14 @@
+{
+  "encounter_id": "D2N077",
+  "method": "fewshot",
+  "model": "claude-opus-5-5",
+  "mistakes": [
+    {
+      "kind": "made_up",
+      "where": "subjective",
+      "draft_says": "feels better when the wrist is held at about chest or keyboard level",
+      "conversation_says": "just a regular level like if you're typing or something and then i just put it on a pillow",
+      "worry": "low"
+    }
+  ]
+}

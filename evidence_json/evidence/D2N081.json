@@ -1,0 +1,139 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Beverly is a 53-year-old female with a recent diagnosis of stage three non-small cell lung cancer who presents for follow-up during neoadjuvant chemotherapy.",
+      "quote": "so beverly is a 53 -year-old female with a recent diagnosis of stage three nonsmile cell lung cancer who presents for follow-up during neo agit chemotherapy"
+    },
+    {
+      "section": "S",
+      "text": "She was diagnosed with a 4 cm left upper lobe nodule, and biopsy was positive for adenocarcinoma. Molecular testing is pending.",
+      "quote": "she was diagnosed with a four . four centimeter left upper lobe nodule biopsy was positive for adenocarcinoma molecular testing is pending at this time"
+    },
+    {
+      "section": "S",
+      "text": "She reports her symptoms are pretty good today, with a minimal cough and a sore throat.",
+      "quote": "my symptoms are pretty good today i just kind of have a minimal cough and a sore throat"
+    },
+    {
+      "section": "S",
+      "text": "She reports a little fatigue that does not seem overwhelming.",
+      "quote": "i have n't had any nausea but you know just slight fatigue it does n't seem to be overwhelming"
+    },
+    {
+      "section": "S",
+      "text": "She has had no nausea.",
+      "quote": "no not as of today"
+    },
+    {
+      "section": "S",
+      "text": "She has not noticed any shortness of breath. The cough is a lingering, light, dry cough.",
+      "quote": "i have n't noticed any shortness of breath it just kind of seems to be a lingering kind of light dry cough"
+    },
+    {
+      "section": "S",
+      "text": "The sore throat is persistent, comes and goes, and is worse at times. She is trying to drink lots of fluids.",
+      "quote": "this kind of seems to be persistent comes and goes it will be worse sometimes and then others it feels better trying to drink lots of fluids"
+    },
+    {
+      "section": "S",
+      "text": "She does not feel anything getting stuck when eating or drinking. She is eating, but not as much as she normally would.",
+      "quote": "no i do n't feel like anything is getting stuck right now and i have n't been i have been eating but not as much as i normally would"
+    },
+    {
+      "section": "S",
+      "text": "She feels supported by the nursing staff and her family, who have come to treatment with her, and she feels mentally strong.",
+      "quote": "i do feel like i have support and mentally you know still feel strong"
+    },
+    {
+      "section": "S",
+      "text": "She is on a combination of two chemotherapies, cisplatin and etoposide, and had her last treatment a few days ago.",
+      "quote": "right now you're on a combination of two different chemotherapies the cisplestan as well as the eupside and you had your last treatment just a few days ago"
+    },
+    {
+      "section": "O",
+      "text": "Vitals look good, including oxygen saturation.",
+      "quote": "so vitals look good especially your oxygen"
+    },
+    {
+      "section": "O",
+      "text": "Neck exam shows no cervical lymphadenopathy and no supraclavicular adenopathy.",
+      "quote": "i do n't appreciate any cervical lymphadenopathy and also no supraclavicular adenopathy"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows regular rate and rhythm with no murmurs.",
+      "quote": "you have a nice regular rate and rhythm with no murmurs that i appreciate"
+    },
+    {
+      "section": "O",
+      "text": "Lung exam shows bilateral crackles on deep breathing, which could represent some fluid.",
+      "quote": "when you're taking some deep breaths i do notice some crackles in your lungs bilaterally"
+    },
+    {
+      "section": "O",
+      "text": "Skin exam shows erythema on the anterior left chest, possibly related to radiation.",
+      "quote": "you do have some erythema on the anterior side of the chest on the left side and this could be related to the radiation"
+    },
+    {
+      "section": "O",
+      "text": "Lower extremities show no edema.",
+      "quote": "i appreciate no edema"
+    },
+    {
+      "section": "O",
+      "text": "Chest x-ray shows mild radiation pneumonitis.",
+      "quote": "it does look like you have some mild radiation pneumonitis"
+    },
+    {
+      "section": "A",
+      "text": "Stage three non-small cell lung cancer (adenocarcinoma), on neoadjuvant chemotherapy and radiation.",
+      "quote": "for the first diagnosis the first problem of the lung cancer"
+    },
+    {
+      "section": "A",
+      "text": "Radiation pneumonitis, which is causing the cough and some of the shortness of breath.",
+      "quote": "so the radiation pneumonitis so that's what causing that cough as well as some of the shortness of breath"
+    },
+    {
+      "section": "A",
+      "text": "Painful swallowing due to inflammation of the esophagus.",
+      "quote": "the painful swallowing that you're having so the inflammation you're having it not only in your lungs but it also in your esophagus as well"
+    },
+    {
+      "section": "P",
+      "text": "Continue the current chemotherapy regimen of cisplatin and etoposide.",
+      "quote": "we're gon na continue with the current regimen of your chemotherapy of the cisplacin and the etoside"
+    },
+    {
+      "section": "P",
+      "text": "Continue the current radiation dose of 45 Gy. When it is complete, repeat imaging, with the hope that the tumor shrinks enough to be removed surgically.",
+      "quote": "continue with your current dose of radiation at forty five grade and when that's complete we will repeat some imaging and hopefully you know the tumor will shrink down enough that we can remove it surgically"
+    },
+    {
+      "section": "P",
+      "text": "Prescribe prednisone 40 mg daily for 5 days to reduce inflammation so she can continue radiation.",
+      "quote": "gon na prescribe you a low dose of prednisone and so that's an will help with the inflammation i'm gon na give you forty milligrams daily for five days"
+    },
+    {
+      "section": "P",
+      "text": "Prescribe lidocaine swish and swallow four times a day, so she can eat after taking it, maintain food and fluid intake, and prevent dehydration and further weight loss.",
+      "quote": "i'm also gon na give you a lidocaine swish and swallow and you can do that four times a day"
+    },
+    {
+      "section": "P",
+      "text": "She has no questions and will be seen at her next visit.",
+      "quote": "i do n't believe so at this time ... so i'll see you at your next visit"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full medication list",
+    "Past medical and surgical history",
+    "Social history (smoking status)",
+    "Specific vital sign values",
+    "Date of the follow-up visit",
+    "Weight",
+    "Family history"
+  ]
+}

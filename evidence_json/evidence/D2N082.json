@@ -1,0 +1,110 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Kyle was referred by his PCP after abnormal lab work showing a low immunoglobulin A level.",
+      "quote": "my pcp told me that i had some abnormal lab work and why she wanted me to be seen by you today"
+    },
+    {
+      "section": "S",
+      "text": "The labs were drawn as part of a recent physical.",
+      "quote": "i had a recent physical and she did this as part of her my physical"
+    },
+    {
+      "section": "S",
+      "text": "He tends to get infections. He gets a lot of colds in the wintertime that linger, but he is unsure if this is more than usual.",
+      "quote": "in the wintertime i get a lot of colds and they do seem to i always say that my colds kind of linger for a long time but i do n't know if it's more than usual"
+    },
+    {
+      "section": "S",
+      "text": "He cannot think of frequent diarrhea or abdominal infections.",
+      "quote": "no not that i can not that i say can think of"
+    },
+    {
+      "section": "S",
+      "text": "There is no known family history of immune deficiency. His family is healthy.",
+      "quote": "no my family is actually pretty healthy"
+    },
+    {
+      "section": "S",
+      "text": "He was recently diagnosed with type 2 diabetes and was started on metformin by his PCP.",
+      "quote": "my pcp just started me on metformin i just got diagnosed with type two diabetes"
+    },
+    {
+      "section": "S",
+      "text": "He has never received a blood transfusion or blood products. He was unable to donate blood because of recent international travel to Zambia.",
+      "quote": "no i actually tried to give blood but they i did n't qualify because i had recently traveled internationally ... i was in zambia"
+    },
+    {
+      "section": "O",
+      "text": "Vitals were reviewed and showed no fever.",
+      "quote": "there is no fever there there is nothing that i'm concerned about there now"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows a regular rate and rhythm with no murmurs.",
+      "quote": "you have a nice regular rate and rhythm and i do n't appreciate any murmurs"
+    },
+    {
+      "section": "O",
+      "text": "Lungs are clear with no wheezes, rales or rhonchi.",
+      "quote": "your lungs are clear there's no wheezes rales or rhonchi"
+    },
+    {
+      "section": "O",
+      "text": "No lymphadenopathy is appreciated on neck exam.",
+      "quote": "i do n't appreciate any lymph lymphadenopathy swollen lymph glands"
+    },
+    {
+      "section": "O",
+      "text": "Abdomen is soft and non-tender.",
+      "quote": "your belly is soft there is no tenderness as i i push around there"
+    },
+    {
+      "section": "O",
+      "text": "Recent lab work is consistent with IgA deficiency.",
+      "quote": "it is consistent as as your pcp noted with an iga deficiency"
+    },
+    {
+      "section": "A",
+      "text": "IgA deficiency, a common immunodeficiency. He does not clearly have the frequent respiratory, sinus or abdominal infections that can accompany it.",
+      "quote": "this does n't necessarily seem to be the case for you"
+    },
+    {
+      "section": "A",
+      "text": "There is a low likelihood of other associated immunodeficiencies.",
+      "quote": "i think there is a low likelihood hood in your case"
+    },
+    {
+      "section": "P",
+      "text": "Order additional blood work, including checking the other antibodies.",
+      "quote": "we're gon na order some additional blood work that includes checking those other antibodies"
+    },
+    {
+      "section": "P",
+      "text": "Reassured the patient that he does not need to be worried at this point. Further guidance will follow the additional studies.",
+      "quote": "i really do n't think you need to be worried now we're gon na check these additional studies and that will give us some more guidance"
+    },
+    {
+      "section": "P",
+      "text": "He should watch for infections that do not stop or are hard to control, and for changes in the abdominal tract such as severe diarrhea.",
+      "quote": "what i want you to watch for is those infections that do n't stop you have trouble getting it under control or you know any changes to your abdominal tract you know severe diarrhea"
+    },
+    {
+      "section": "P",
+      "text": "If he needs any blood products, he should tell providers he has a history of IgA deficiency because of the risk of a strong reaction.",
+      "quote": "anytime you get blood just make sure you say that you have a history of a an an iga deficiency"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full medication list (only metformin mentioned)",
+    "Metformin dose",
+    "Actual vital sign values including weight",
+    "Specific IgA level",
+    "Names of the additional antibody tests ordered",
+    "Specific follow-up date or interval",
+    "Diabetes management plan",
+    "Smoking, alcohol or other social history"
+  ]
+}

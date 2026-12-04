@@ -1,0 +1,94 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Right finger pain.",
+      "quote": "is your , is your right finger hurting ? [patient] yes ."
+    },
+    {
+      "section": "S",
+      "text": "Sharon Brooks is a 48-year-old female who presents for evaluation of right finger pain.",
+      "quote": "sharon brooks is a 48 year old female here for right finger pain"
+    },
+    {
+      "section": "S",
+      "text": "She was skiing over the weekend, went over moguls, and got her strap caught on her finger, which bent it back.",
+      "quote": "i was skiing over the weekend- ... i tend to get my strap caught on my finger- ... and it kind of bent it back a bit"
+    },
+    {
+      "section": "S",
+      "text": "The injury occurred on Sunday.",
+      "quote": "that was sunday"
+    },
+    {
+      "section": "S",
+      "text": "She tried ice and has been taking ibuprofen, but the finger is still very painful.",
+      "quote": "i tried , um , putting ice on it . ... i've been taking ibuprofen , but it's still very painful ."
+    },
+    {
+      "section": "S",
+      "text": "Movement makes the pain worse.",
+      "quote": "yeah , movement ."
+    },
+    {
+      "section": "S",
+      "text": "She has recently had constipation and takes Miralax for it.",
+      "quote": "i have been suffering from constipation recently . ... miralax . that's it ."
+    },
+    {
+      "section": "S",
+      "text": "She had an appendectomy at age 18.",
+      "quote": "i did have my appendix taken out when i was 18 ."
+    },
+    {
+      "section": "O",
+      "text": "She has tenderness over the distal phalanx at the tip of the finger and over the adjacent joint itself.",
+      "quote": "you do have some tenderness over your distal phalanx , which is the tip of your finger . there is , uh , some tenderness over that joint itself ."
+    },
+    {
+      "section": "O",
+      "text": "There is no tenderness over the proximal joint or the metacarpophalangeal joint.",
+      "quote": "i do n't feel any tenderness over your proximal joint or your metacarpophalangeal joint"
+    },
+    {
+      "section": "O",
+      "text": "She has pain with flexion. She is able to bend and extend the finger and touch her thumb with it.",
+      "quote": "you have some pain flexion as well ... can you bend your finger for me ? [patient] yeah . ... can you touch your thumb with it ? [patient] yes ."
+    },
+    {
+      "section": "O",
+      "text": "X-rays of the finger are normal with no fractures, and alignment is good.",
+      "quote": "your x-ray looks normal with no fractures"
+    },
+    {
+      "section": "A",
+      "text": "Right index finger contusion at the fingertip, with no fracture.",
+      "quote": "the diagnosis would be a right hand , uh , index finger contusion on the tip of your finger"
+    },
+    {
+      "section": "P",
+      "text": "Aluminum foam splint for the finger.",
+      "quote": "i would recommend we get you a s- uh , aluminum foam splint"
+    },
+    {
+      "section": "P",
+      "text": "Motrin 600 mg every 6 hours for about a week.",
+      "quote": "we'll get you some motrin . uh , we'll give you 600 milligrams every six hours and we'll take that for about a week"
+    },
+    {
+      "section": "P",
+      "text": "She should call and return if it does not get better.",
+      "quote": "if it does n't get better , why do n't you call us and come back at that point ?"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Complete medication list beyond Miralax and ibuprofen",
+    "Vital signs",
+    "Hand dominance",
+    "Social history",
+    "Family history",
+    "Number of x-ray views",
+    "Specific follow-up interval"
+  ]
+}

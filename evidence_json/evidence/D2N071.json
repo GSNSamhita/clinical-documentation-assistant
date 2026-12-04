@@ -1,0 +1,136 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Ralph is a 62-year-old male with a past medical history of depression, prior lobectomy and hypertension who presents for his annual exam.",
+      "quote": "so ralph is a 62-year-old male with a past medical history significant for depression and prior lobectomy as well as hypertension , who presents for his annual exam"
+    },
+    {
+      "section": "S",
+      "text": "He reports he is doing relatively okay, with a tough spring due to pollen and some stress from moving his oldest daughter into her college dorm.",
+      "quote": "relatively speaking , okay . it was kind of a , a tough spring with all the pollen and everything and , uh , we dropped my oldest daughter off at college and moved her into her dorm"
+    },
+    {
+      "section": "S",
+      "text": "Depression: he has been staying on top of his medications, has not had any incidents in a while, and reports it is managed and maintained. He was started on Prozac last year.",
+      "quote": "i've been staying on top of the meds , and i have n't had any incidents in a while , so it's , it's been pretty good , and everything's managed and maintained"
+    },
+    {
+      "section": "S",
+      "text": "Hypertension: he reports it has been more of a struggle. He is on Norvasc, is regular with it during the work week, but sometimes forgets it or forgets to bring it on weekends.",
+      "quote": "still kind of working with my hypertension . that's been a little bit more of a struggle than anything ... i'm pretty regular with the medications during the business week , but on there's weekends , you know , if i'm on the fly or doing something , sometimes i forget"
+    },
+    {
+      "section": "S",
+      "text": "He had a lobectomy a couple of years ago. His breathing has been good other than during heat and pollen.",
+      "quote": "other than during the heat and the pollen , it's been pretty good"
+    },
+    {
+      "section": "S",
+      "text": "He endorsed nasal congestion from the pollen on the review of systems.",
+      "quote": "you endorsed some nasal congestion from the pollen"
+    },
+    {
+      "section": "S",
+      "text": "He runs 4 to 5 miles a day in the morning. When it is humid he struggles a little with exertional shortness of breath and may feel some pounding in his chest, which usually goes away.",
+      "quote": "i regularly , uh , go for a run in the morning . that's my workout , and sometimes if it's , uh , relatively humid , i'll struggle a little bit , and i might feel a little bit of pounding in my chest . it usually goes away"
+    },
+    {
+      "section": "S",
+      "text": "He needs a refill of Prozac.",
+      "quote": "actually , i do need a refill"
+    },
+    {
+      "section": "O",
+      "text": "Blood pressure in the office today is 120/80, which is lower than his prior readings.",
+      "quote": "your blood pressure looks quite well , at 120 over 80 ... it looks lower than it has in the past"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam reveals a slight 2/6 systolic ejection murmur.",
+      "quote": "i hear a slight two out of six systolic ejection murmur"
+    },
+    {
+      "section": "O",
+      "text": "Lungs are clear to auscultation, and there is no lower extremity edema.",
+      "quote": "your lungs sound nice and clear , and you do n't have any lower extremity edema"
+    },
+    {
+      "section": "O",
+      "text": "There is pain to palpation of the sinuses, consistent with some congestion.",
+      "quote": "you do have some pain to palpation of the , of the sinuses here , so i think you do have a little bit of congestion there"
+    },
+    {
+      "section": "O",
+      "text": "EKG done before the visit is completely normal.",
+      "quote": "it looks like your ekg is completely normal"
+    },
+    {
+      "section": "O",
+      "text": "Chest x-ray looks normal, with no abnormality related to the prior lobectomy.",
+      "quote": "we also did a chest x-ray , which , which looks really good , uh , and you know , your prior lobectomy , there's no ... everything looks good , okay ? it looks normal"
+    },
+    {
+      "section": "A",
+      "text": "Depression, doing well with the current strategy.",
+      "quote": "your depression , it seems , again , like you're doing really well"
+    },
+    {
+      "section": "A",
+      "text": "Status post lobectomy, with no further workup needed as he is exercising a lot and his breathing function is fine.",
+      "quote": "i do n't think we need to do any more workup of that . it seems like you're exercising a lot . your breathing function is fine"
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, well controlled and much better over the last several years.",
+      "quote": "you're doing a great job of keeping it controlled ... it's much better over the last several years"
+    },
+    {
+      "section": "A",
+      "text": "Systolic murmur needing further evaluation. The chest pounding is not of much concern given the normal EKG.",
+      "quote": "i'm not too concerned about that , that chest pounding ... order just , um , an echocardiogram for that murmur"
+    },
+    {
+      "section": "P",
+      "text": "Continue Prozac 20 mg daily, and a refill was ordered.",
+      "quote": "let's continue you on the prozac 20 milligrams a day ... order a refill of prozac , 20 milligrams daily"
+    },
+    {
+      "section": "P",
+      "text": "No follow-up with the surgeon is needed for the lobectomy.",
+      "quote": "i do n't think you need to follow up with the surgeon anymore"
+    },
+    {
+      "section": "P",
+      "text": "Continue the current blood pressure medication.",
+      "quote": "so continue on the current medication"
+    },
+    {
+      "section": "P",
+      "text": "Order an echocardiogram for the murmur.",
+      "quote": "i do wan na order just , um , an echocardiogram for that murmur"
+    },
+    {
+      "section": "P",
+      "text": "Order routine blood work.",
+      "quote": "we'll go ahead and order , um , your routine blood work"
+    },
+    {
+      "section": "P",
+      "text": "The doctor will follow up with the results and be in touch through the patient portal.",
+      "quote": "i'll just follow up with the results ... i'll be in touch with you through the patient portal"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full current medication list with doses (Norvasc dose not stated)",
+    "Duration of the chest pounding and shortness of breath",
+    "Surgical history details and date of lobectomy",
+    "Family and social history (smoking, alcohol)",
+    "Other vital signs (heart rate, temperature, respiratory rate, oxygen saturation, weight)",
+    "Timing of the echocardiogram and the follow-up visit",
+    "Specific blood work tests ordered",
+    "Treatment for the sinus congestion",
+    "Counseling on medication adherence on weekends"
+  ]
+}

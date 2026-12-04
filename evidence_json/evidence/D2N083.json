@@ -1,0 +1,115 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Lawrence presents for evaluation of right elbow pain.",
+      "quote": "you came in to see us today for an evaluation of that right elbow pain"
+    },
+    {
+      "section": "S",
+      "text": "He has been doing a lot of pottery during the pandemic and developed the elbow pain over the past week.",
+      "quote": "i've been doing a lot of pottery and over the past week i then started to develop this elbow pain"
+    },
+    {
+      "section": "S",
+      "text": "The pain is on the inside of the right elbow, stays mostly at the elbow, and can radiate a bit down into the forearm. It does not go into the shoulder.",
+      "quote": "it does n't go into my shoulder it's it stays mostly at my elbow but it can go down a bit into my forearm"
+    },
+    {
+      "section": "S",
+      "text": "He reports no trauma and no previous injury to the right elbow.",
+      "quote": "no nothing i i really was trying to think if there is anything else and i ca n't think of anything"
+    },
+    {
+      "section": "S",
+      "text": "He rates the pain as 6 out of 10.",
+      "quote": "i would say probably a six"
+    },
+    {
+      "section": "S",
+      "text": "The pain keeps him up at night.",
+      "quote": "okay and does that pain keep you up at night [patient] it does"
+    },
+    {
+      "section": "S",
+      "text": "He tries to work through it using his arm, but it is sometimes difficult to lift and do things because of the pain.",
+      "quote": "it's difficult for me sometimes to lift and do things because of that pain"
+    },
+    {
+      "section": "S",
+      "text": "The pain has been going on for about four days.",
+      "quote": "about four days now"
+    },
+    {
+      "section": "S",
+      "text": "Ibuprofen helps a little but not much.",
+      "quote": "i've tried ibuprofen that helps a little but not much"
+    },
+    {
+      "section": "O",
+      "text": "Vitals look good.",
+      "quote": "your vitals look good"
+    },
+    {
+      "section": "O",
+      "text": "Right elbow exam shows pain to palpation with moderate tenderness of the medial epicondyle.",
+      "quote": "you are positive for pain to palpation you do note that moderate tenderness of the medial epicondyle"
+    },
+    {
+      "section": "O",
+      "text": "He has pain with forearm pronation but not with turning the wrist as if turning a door knob.",
+      "quote": "you were positive for pain when you pronate that that that forearm"
+    },
+    {
+      "section": "O",
+      "text": "He has pain with resisted wrist flexion.",
+      "quote": "you are positive for pain with resistance against flexion of that left wrist"
+    },
+    {
+      "section": "O",
+      "text": "X-ray of the right elbow shows no fracture or bony abnormality.",
+      "quote": "i do n't see any fracture or bony abnormality of that right elbow"
+    },
+    {
+      "section": "A",
+      "text": "Right elbow pain consistent with medial epicondylitis, caused by overuse and potential damage of the tendons that bend the wrist toward the palm.",
+      "quote": "i do believe that this is consistent with medial epicondylitis which is caused by the overuse and potential damage of those tendons"
+    },
+    {
+      "section": "P",
+      "text": "Rest the elbow. A sling is ordered, to be worn while awake.",
+      "quote": "i want you to rest it i'm gon na order a sling and i want you to wear the sling while you're awake"
+    },
+    {
+      "section": "P",
+      "text": "Apply ice to the elbow for twenty minutes three times a day.",
+      "quote": "apply ice to the elbow for twenty minutes three times a day"
+    },
+    {
+      "section": "P",
+      "text": "Ibuprofen 600 mg every 6 hours with food for a full week.",
+      "quote": "ibuprofen that's gon na be six hundred milligrams q.6 h. with food and i want you to take that for a full week"
+    },
+    {
+      "section": "P",
+      "text": "Hold off on any pottery work for the next couple of weeks.",
+      "quote": "i want you to hold off for the next couple of weeks on doing any type of pottery work"
+    },
+    {
+      "section": "P",
+      "text": "Follow up in one week to reassess. The nurse will set him up with the sling.",
+      "quote": "i wan na see you again in a week and i wan na see how you're doing"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Current medication list",
+    "Past medical and surgical history",
+    "Patient age",
+    "Family and social history",
+    "Review of systems",
+    "Specific vital sign values",
+    "Numbness or tingling",
+    "Whether the patient is right or left hand dominant"
+  ]
+}

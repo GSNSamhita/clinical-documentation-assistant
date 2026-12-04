@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Philip presents for right knee pain.",
+      "quote": "you're coming in for some right knee pain"
+    },
+    {
+      "section": "S",
+      "text": "He has a past medical history of hypertension.",
+      "quote": "you have a past medical history of hypertension"
+    },
+    {
+      "section": "S",
+      "text": "He slipped and fell while doing work on his property and continues to have knee problems.",
+      "quote": "i was just doing some work on my property and i i accidentally slipped and fell down and i just still having some knee issues"
+    },
+    {
+      "section": "S",
+      "text": "The injury happened a week ago.",
+      "quote": "it's been a week now"
+    },
+    {
+      "section": "S",
+      "text": "Pain occurs when flexing the knee, moving it up and down, and putting pressure on it.",
+      "quote": "when i'm flexing my knee when i'm moving it up and down and i put pressure on it"
+    },
+    {
+      "section": "S",
+      "text": "He felt something pop at the time of injury.",
+      "quote": "i did feel something pop yes"
+    },
+    {
+      "section": "S",
+      "text": "He reports a little swelling of the knee.",
+      "quote": "little bit swollen yeah"
+    },
+    {
+      "section": "S",
+      "text": "He has taken ibuprofen for the swelling.",
+      "quote": "just taking some ibuprofen just for some swelling"
+    },
+    {
+      "section": "S",
+      "text": "Pain is not significant at rest, and is about 4 to 5 out of 10 with movement.",
+      "quote": "when i'm stationary i do n't really feel a lot of pain but if i start doing some mobility i would say probably a four five"
+    },
+    {
+      "section": "S",
+      "text": "He is on lisinopril 20 mg for hypertension and reports taking his medications regularly.",
+      "quote": "you're on twenty milligrams of lisinopril ... have you been taking your medications regularly\n[patient] yes i have"
+    },
+    {
+      "section": "S",
+      "text": "He has not made changes to his diet or sodium intake and says he needs help with this.",
+      "quote": "i definitely need some help there i have not have not made some some changes"
+    },
+    {
+      "section": "S",
+      "text": "He denies chest pain, abdominal pain and shortness of breath today.",
+      "quote": "make sure you're not having any chest pain today\n[patient] no\n[doctor] are you any belly pain\n[patient] no\n[doctor] no shortness of breath just wan na make sure\n[patient] no"
+    },
+    {
+      "section": "O",
+      "text": "Blood pressure on arrival was 150/70.",
+      "quote": "your blood pressure was a little bit high it was one fifty over seventy"
+    },
+    {
+      "section": "O",
+      "text": "Lungs are clear bilaterally with no wheezes or crackles.",
+      "quote": "your lungs are clear bilaterally i do n't hear any wheezes or crackles"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam reveals a grade 2/6 systolic ejection murmur, which was already known.",
+      "quote": "i do still hear that grade two out of six systolic ejection murmur and you already had that"
+    },
+    {
+      "section": "O",
+      "text": "Right knee exam shows pain to palpation of the medial aspect, pain with flexion and extension, edema around the knee and an effusion.",
+      "quote": "you do have pain to palpation of the medial aspect of your right knee you have some pain with flexion extension i also identify some edema around the knee and some effusion"
+    },
+    {
+      "section": "O",
+      "text": "Lateral knee palpation was not painful.",
+      "quote": "how about when i press on the outs the outside gon na press on the outside is that painful\n[patient] no"
+    },
+    {
+      "section": "O",
+      "text": "Right knee x-ray shows no fractures or bony abnormalities.",
+      "quote": "we did do an x-ray of that right knee and luckily you did n't break anything so there is no fractures no bony abnormalities"
+    },
+    {
+      "section": "A",
+      "text": "Right knee medial collateral ligament (MCL) strain, likely from a twisting mechanism during the fall.",
+      "quote": "you have what we call a mcl strain so a medial collateral ligament strain"
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, on lisinopril, with blood pressure mildly elevated today; possible white coat effect, and diet remains poorly controlled.",
+      "quote": "you might have a little white coat syndrome ... your diet is little bit out of control"
+    },
+    {
+      "section": "P",
+      "text": "Prescribe ibuprofen 800 mg twice a day for swelling and pain.",
+      "quote": "i'm gon na prescribe you some ibuprofen eight hundred milligrams and you can take that twice a day"
+    },
+    {
+      "section": "P",
+      "text": "Place the patient in a knee brace to support the muscles and allow healing.",
+      "quote": "i'm also gon na put you in a a knee brace just to try and support those muscles to allow it to heal"
+    },
+    {
+      "section": "P",
+      "text": "Ice the knee for 20 minutes at a time, three to four times a day.",
+      "quote": "you can do that for twenty minutes at a time for three to four times a day"
+    },
+    {
+      "section": "P",
+      "text": "Elevate the leg and stay off it for a couple of weeks.",
+      "quote": "you can elevate your leg stay off your stay off your leg ... for a couple of weeks"
+    },
+    {
+      "section": "P",
+      "text": "Continue lisinopril 20 mg for hypertension.",
+      "quote": "i'm gon na keep you on that twenty of lisinopril"
+    },
+    {
+      "section": "P",
+      "text": "Refer to nutrition for diet help, with the hope of eventually getting him off lisinopril.",
+      "quote": "i also want to get you a referral to nutrition just to try to help you with that diet"
+    },
+    {
+      "section": "P",
+      "text": "Counseled to lower salt intake.",
+      "quote": "we definitely need to get you to lower that salt intake get your diet a little bit better"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full medication list beyond lisinopril and ibuprofen",
+    "Surgical and family history",
+    "Social history",
+    "Temperature, heart rate, respiratory rate, oxygen saturation",
+    "Specific follow-up interval",
+    "Ligament stability testing or gait assessment"
+  ]
+}

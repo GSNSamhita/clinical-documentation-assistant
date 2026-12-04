@@ -1,0 +1,65 @@
+D2N068: 5977 in, 1732 out, 9.65s, about $0.0293
+D2N069: 4985 in, 2448 out, 14.46s, about $0.0345
+D2N070: 6330 in, 2160 out, 11.54s, about $0.0343
+D2N071: 5482 in, 2066 out, 11.9s, about $0.0316
+D2N072: 4878 in, 1122 out, 7.08s, about $0.0210
+D2N073: 5827 in, 2014 out, 10.6s, about $0.0318
+D2N074: 5929 in, 2863 out, 14.43s, about $0.0405
+D2N075: 5634 in, 1717 out, 9.75s, about $0.0284
+D2N076: 5939 in, 3220 out, 18.49s, about $0.0441
+D2N077: 6407 in, 1909 out, 11.03s, about $0.0319
+D2N078: 5337 in, 2000 out, 10.72s, about $0.0307
+D2N079: 5026 in, 1438 out, 7.71s, about $0.0244
+D2N080: 5611 in, 3185 out, 18.32s, about $0.0431
+D2N081: 5341 in, 2091 out, 11.0s, about $0.0316
+D2N082: 5431 in, 2525 out, 13.93s, about $0.0361
+D2N083: 4945 in, 1374 out, 7.69s, about $0.0236
+D2N084: 5187 in, 2011 out, 10.9s, about $0.0305
+D2N085: 4622 in, 1544 out, 8.41s, about $0.0247
+D2N086: 5747 in, 3746 out, 21.17s, about $0.0490
+D2N087: 6475 in, 3371 out, 20.04s, about $0.0467
+Run total about $0.668. Log: /Users/sam1318/Documents/clinical-documentation-assistant/runs/run_log.csv
+ROUGE implementation: rouge-score
+method                   basic  evidence  fewshot  rule_based
+n_conversations         20.000    20.000   20.000      20.000
+full_rouge1              0.583     0.599    0.639       0.406
+full_rouge2              0.240     0.277    0.327       0.161
+full_rougeL              0.319     0.349    0.401       0.215
+subjective_rouge1        0.496     0.509    0.543       0.237
+objective_rouge1         0.569     0.581    0.611       0.192
+assessment_plan_rouge1   0.476     0.514    0.559       0.343
+full_rouge1_ci_low       0.564     0.576    0.617       0.382
+full_rouge1_ci_high      0.603     0.622    0.662       0.433
+            count  sum  mean
+method                      
+basic          20   71  3.55
+evidence       20   32  1.60
+fewshot        20   50  2.50
+rule_based     20    0  0.00
+Details: results/fact_check_flags.csv  (open each flag and check the conversation)
+Drafts checked: 20
+Sentences: 474, with a quote found in the conversation: 469 (98.9%)
+Sentences to read yourself: 5  (see results/source_check_unverified.csv)
+encounter_id  sentences  verified  unverified  pct_verified
+      D2N068         26        25           1          96.2
+      D2N069         18        18           0         100.0
+      D2N070         26        26           0         100.0
+      D2N071         24        24           0         100.0
+      D2N072         16        16           0         100.0
+      D2N073         27        25           2          92.6
+      D2N074         31        31           0         100.0
+      D2N075         21        20           1          95.2
+      D2N076         25        24           1          96.0
+      D2N077         23        23           0         100.0
+      D2N078         27        27           0         100.0
+      D2N079         18        18           0         100.0
+      D2N080         27        27           0         100.0
+      D2N081         25        25           0         100.0
+      D2N082         19        19           0         100.0
+      D2N083         20        20           0         100.0
+      D2N084         28        28           0         100.0
+      D2N085         21        21           0         100.0
+      D2N086         26        26           0         100.0
+      D2N087         26        26           0         100.0
+Matplotlib is building the font cache; this may take a moment.
+Saved results/scores_by_method.png

@@ -1,0 +1,118 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Ms. Betty Hill is a new patient, referred from the ER for esophagitis, with a past medical history of uterine fibroids and anemia.",
+      "quote": "she has a past medical history of uterine fibroids and anemia . she's a new patient with a referral from the er of esophagitis"
+    },
+    {
+      "section": "S",
+      "text": "She had four days of chest pain in early October 2020, which stopped and has not recurred.",
+      "quote": "i was having chest pains, but it stopped after four days , and i have n't had any since then"
+    },
+    {
+      "section": "S",
+      "text": "The pain began randomly, and nothing she did relieved it, so she went to the emergency room.",
+      "quote": "it just it randomly . i tolerated it for four days but then had to go to the emergency room because nothing i did relieved it"
+    },
+    {
+      "section": "S",
+      "text": "The pain was in the center of her chest behind the breastbone, was sharp, and felt like a heart attack.",
+      "quote": "it was here in the center of my chest , right behind my breastbone . it felt like i was having a heart attack . the pain was really sharp ."
+    },
+    {
+      "section": "S",
+      "text": "The pain was worse with eating.",
+      "quote": "was the pain worse with eating or exercise ? [patient] yes . with eating ."
+    },
+    {
+      "section": "S",
+      "text": "She also had difficulty swallowing; the chest pain and swallowing problem resolved about three days after the ER visit.",
+      "quote": "the chest pain and swallowing problem got better about three days after i went to the er"
+    },
+    {
+      "section": "S",
+      "text": "She is unsure whether she had heartburn at the time, as she has never had heartburn.",
+      "quote": "maybe . i do n't think i've ever had heartburn , so i'm not sure what that feels like ."
+    },
+    {
+      "section": "S",
+      "text": "In the ER an EKG and blood tests were normal and no medications were prescribed.",
+      "quote": "no . they ran an ekg and did blood tests , but like i said , everything was normal ."
+    },
+    {
+      "section": "S",
+      "text": "She has been trying to lose weight, reports no abdominal pain, and has normal bowel movements.",
+      "quote": "i've been trying to lose weight . ... uh , no . ... they're normal ."
+    },
+    {
+      "section": "S",
+      "text": "She is not aware of any family history of GI problems.",
+      "quote": "i do n't think so ."
+    },
+    {
+      "section": "S",
+      "text": "She had a cholecystectomy several years ago.",
+      "quote": "they took my gall bladder out several years ago ."
+    },
+    {
+      "section": "S",
+      "text": "She was going through a stressful job transition around the time of the symptoms.",
+      "quote": "i was going through a really stressful job transition right around the time this happened ."
+    },
+    {
+      "section": "O",
+      "text": "The ER records, including a normal cardiac workup, were reviewed.",
+      "quote": "i reviewed our records from the er , including the normal cardiac workup"
+    },
+    {
+      "section": "O",
+      "text": "There was no lower abdominal tenderness.",
+      "quote": "so when i push on your lower belly , do you have any pain , or does it feel tender ? [patient] no ."
+    },
+    {
+      "section": "O",
+      "text": "Exam showed mild tenderness to light palpation in the upper abdominal quadrants, about equal on the left and right, with the rest of the exam normal.",
+      "quote": "we'll say you have some mild tenderness to light palpation in the upper abdominal quadrants , but everything on your exam looks normal and looks good ."
+    },
+    {
+      "section": "A",
+      "text": "Chest pain episode with differential including GERD, dyspepsia, esophagitis, musculoskeletal etiologies, and anxiety; cardiac causes were ruled out by ER testing.",
+      "quote": "let's list her possible etiologies such as , uh , gerd , dyspepsia , esophagitis , musculoskeletal etiologies , and anxiety"
+    },
+    {
+      "section": "A",
+      "text": "Suspect an anxiety attack related to her job transition, with possible contribution from musculoskeletal etiologies.",
+      "quote": "suspect she had an anxiety attack related to her job transition , plus or minus a contribution from her musculoskeletal etiologies"
+    },
+    {
+      "section": "P",
+      "text": "Options of EGD versus monitoring symptoms were discussed; EGD would likely show nothing if esophagitis has already healed.",
+      "quote": "so we could do an , uh , egd or upper endoscopy to take a look at your esophagus and stomach ."
+    },
+    {
+      "section": "P",
+      "text": "The patient elected to hold off on EGD and self-monitor her symptoms.",
+      "quote": "i'd like to hold off on the egd and wait to see if i have more symptoms ."
+    },
+    {
+      "section": "P",
+      "text": "She will call the office with any additional episodes of pain or other concerning symptoms, in which case an EGD will be scheduled.",
+      "quote": "you can call the office if you have any additional episodes of pain or any other symptoms you're concerned about . if that happens , we'll get you scheduled for an egd"
+    },
+    {
+      "section": "P",
+      "text": "She will follow up as needed for any other GI complaints.",
+      "quote": "you can follow up with me ... follow up with me as needed for any other gi complaints ."
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Current medication list",
+    "Vital signs",
+    "Social history (alcohol, tobacco)",
+    "Review of systems beyond GI symptoms",
+    "Cardiac and lung exam findings",
+    "Weight or BMI"
+  ]
+}

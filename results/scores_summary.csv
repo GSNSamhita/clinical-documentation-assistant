@@ -1,0 +1,5 @@
+method,n_conversations,full_rouge1,full_rouge2,full_rougeL,subjective_rouge1,objective_rouge1,assessment_plan_rouge1,full_bertscore_f1,full_rouge1_ci_low,full_rouge1_ci_high
+basic,20,0.583,0.24,0.319,0.496,0.569,0.476,0.867,0.564,0.603
+evidence,20,0.599,0.277,0.349,0.509,0.581,0.514,0.875,0.576,0.622
+fewshot,20,0.639,0.327,0.401,0.543,0.611,0.559,0.887,0.617,0.662
+rule_based,20,0.406,0.161,0.215,0.237,0.192,0.343,0.81,0.382,0.433

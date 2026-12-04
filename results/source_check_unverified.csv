@@ -1,0 +1,6 @@
+folder,encounter_id,section,sentence,quote
+evidence,D2N068,A,Congestive heart failure with fluid retention.,"for your congestive heart failure , i think you're retaining fluid"
+evidence,D2N073,S,"She has no pacemaker or defibrillator, sleep apnea, or nighttime oxygen use.","do you have a pacemaker or defibrillator , or have sleep apnea , or use oxygen at night ? ... no ."
+evidence,D2N073,O,On abdominal exam she had no tenderness.,is there any tenderness where i'm pressing ? ... no .
+evidence,D2N075,S,"She has been trying to lose weight, reports no abdominal pain, and has normal bowel movements.","i've been trying to lose weight . ... uh , no . ... they're normal ."
+evidence,D2N076,S,"There is no family history of kidney failure, dialysis or transplant.","anybody in the family with kidney failure , dialysis or transplant ? ... no ."

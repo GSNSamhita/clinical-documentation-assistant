@@ -1,0 +1,138 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Katherine is a 22-month-old female twin with Smith-Magenis syndrome, seen by nephrology for kidney screening.",
+      "quote": "twin with smith magenis syndrome"
+    },
+    {
+      "section": "S",
+      "text": "The family is here to make sure her kidneys are looking good.",
+      "quote": "we are just here to make sure that her kidneys are looking good right now ."
+    },
+    {
+      "section": "S",
+      "text": "The geneticist told the mother that people with this syndrome sometimes have kidney trouble.",
+      "quote": "sometimes people with this syndrome , they have trouble with their kidneys ."
+    },
+    {
+      "section": "S",
+      "text": "Her birth weight was about 4 pounds 8 ounces, and her twin's was 3 pounds 13 ounces.",
+      "quote": "she was about 4 pounds , 8 ounces . and her twin was a bit smaller , at 3 pounds , 13 ounces ."
+    },
+    {
+      "section": "S",
+      "text": "As a newborn she had feeding problems with breathing stopping while eating.",
+      "quote": "she just had problems with eating , where she would stop breathing when she was eating ."
+    },
+    {
+      "section": "S",
+      "text": "She has significant reflux and sees a GI doctor.",
+      "quote": "she does have a gi doctor , because she has reflex really bad ."
+    },
+    {
+      "section": "S",
+      "text": "She was taken off cow's milk on the dietician's advice.",
+      "quote": "she also had a dietician , who told us to take her off cow's milk . which we did ."
+    },
+    {
+      "section": "S",
+      "text": "She was late to walk and sit. She is now crawling and trying to take steps.",
+      "quote": "now she is crawling and she is trying to take steps"
+    },
+    {
+      "section": "S",
+      "text": "She is in feeding, occupational and physical therapy, and speech therapy will start within a couple of weeks.",
+      "quote": "she's in feeding therapy , occupational therapy , and also physical therapy ."
+    },
+    {
+      "section": "S",
+      "text": "She has also seen an allergist, neurologist, geneticist, orthopedics, ophthalmology and audiology.",
+      "quote": "we have also seen an orthopedic and an ophthalmologist ."
+    },
+    {
+      "section": "S",
+      "text": "She has about 8 to 10 wet diapers in 24 hours. Mother says she urinates a lot and seems to drink a lot.",
+      "quote": "yeah , it's around 8 to 10 . ... she seems to pee a lot , and it feels like she drinks a lot too ."
+    },
+    {
+      "section": "S",
+      "text": "She drinks pea protein milk, water, and sometimes water with a little juice. Mother feels she is drinking better now.",
+      "quote": "i give her that milk , water now that she's used to it , and sometimes water with just a little bit of juice ."
+    },
+    {
+      "section": "S",
+      "text": "Her twin sister is doing well with no problems and is about the same size. Katherine is a little shorter and chunkier.",
+      "quote": "she's doing really good . she's running around , and she does n't have any problems ."
+    },
+    {
+      "section": "S",
+      "text": "She has a 9-year-old brother with autism.",
+      "quote": "i have a son also who is nine . he also has autism ."
+    },
+    {
+      "section": "S",
+      "text": "There is no family history of kidney failure, dialysis or transplant.",
+      "quote": "anybody in the family with kidney failure , dialysis or transplant ? ... no ."
+    },
+    {
+      "section": "O",
+      "text": "She is a well-nourished female who is slightly fussy during the exam.",
+      "quote": "physical exams show the well-nourished female , who is slightly fussy when examined ."
+    },
+    {
+      "section": "O",
+      "text": "Her eyes appear small.",
+      "quote": "eyes are small appearing ."
+    },
+    {
+      "section": "O",
+      "text": "She has mild hypotonia of the lower extremities.",
+      "quote": "she has mild hypotonia of the lower extremities in her arms ."
+    },
+    {
+      "section": "O",
+      "text": "External female genitalia are normal.",
+      "quote": "normal external female genitalia ."
+    },
+    {
+      "section": "A",
+      "text": "Smith-Magenis syndrome, a chromosomal deletion syndrome that can affect several organ systems.",
+      "quote": "several organ systems can be affected by this chromosomal deletion syndrome ."
+    },
+    {
+      "section": "A",
+      "text": "Congenital anomalies of the kidney and urinary tract have been reported with this syndrome, so screening is needed.",
+      "quote": "congenital anomalies of the kidney and urinary tract have been reported in the literature ."
+    },
+    {
+      "section": "P",
+      "text": "Kidney ultrasound will be done today as screening.",
+      "quote": "we will obtain the screening of the kidneys by ultrasound today ."
+    },
+    {
+      "section": "P",
+      "text": "The doctor will call the family with the results. If normal, no further visit is needed. If abnormal, she can be seen in Kennesaw.",
+      "quote": "i'll call you with the results . if it's normal , you wo n't need to see me again , but if it's abnormal , you can see me in kennesaw ."
+    },
+    {
+      "section": "P",
+      "text": "If the ultrasound is abnormal, next steps and future follow-up will be determined. Follow-up should be at the town center location, since the family lives in Dallas, Georgia.",
+      "quote": "the family lives in dallas , georgia , so her follow-up should be at the town center location ."
+    },
+    {
+      "section": "P",
+      "text": "The nurse will have the family complete paperwork and give instructions for the ultrasound.",
+      "quote": "the nurse will be in to have you complete some paperwork , and give you instructions for the ultrasound ."
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Current medication list",
+    "Vital signs and growth measurements",
+    "Heart, lung and ear exam findings",
+    "Past medical and surgical history details",
+    "Immunization status",
+    "Developmental milestones beyond those mentioned"
+  ]
+}

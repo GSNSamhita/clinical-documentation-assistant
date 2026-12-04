@@ -1,0 +1,169 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Pituitary lesion and worsening headaches; seen in consultation at the request of Dr. Henry Howard for possible surgical intervention.",
+      "quote": "the patient is seen in consultation at the request of dr. henry howard for possible surgical intervention"
+    },
+    {
+      "section": "S",
+      "text": "Mr. Ward is a 52-year-old male with a newly diagnosed pituitary lesion.",
+      "quote": "this is a 52-year-old male with dia- newly diagnosed pituitary lesion"
+    },
+    {
+      "section": "S",
+      "text": "He presented to his primary care provider on 3/1/21 with worsening headaches over the past few months and had no prior trouble with headaches.",
+      "quote": "mr . ward presented to his primary care provider , dr. howard , on 3/1/21 complaining of worsening headaches over the past few months . he denied any trouble with headaches in the past"
+    },
+    {
+      "section": "S",
+      "text": "Workup with brain MRI and serology incidentally discovered a pituitary lesion.",
+      "quote": "worked out for worsening headaches was initiated with brain mri and serology where pituitary lesion was incidentally discovered"
+    },
+    {
+      "section": "S",
+      "text": "The headaches are located behind the eyes and described as a dull nagging ache.",
+      "quote": "located behind my eyes . it's like a dull nagging ache"
+    },
+    {
+      "section": "S",
+      "text": "Onset was about three months ago with gradual worsening, from 3/10 severity initially to about 6/10 now.",
+      "quote": "it started about three months ago . and they've been getting worse over time . at first it was like three out of 10 severity , and it just gradually worsened . and now it's about six out of 10 severity"
+    },
+    {
+      "section": "S",
+      "text": "Headaches are worse in the morning, last a few hours at a time, and nothing makes them better or worse.",
+      "quote": "the headaches do tend to be worse in the morning and it feels like a dull ache behind the eyes . they last a few hours at a time , nothing makes them better or worse"
+    },
+    {
+      "section": "S",
+      "text": "He denies feeling sick, fever, rash, neck problems, numbness, tingling, and has never passed out.",
+      "quote": "i have n't been sick or felt sick . ca n't recall a fever or any kind of rash . no- no neck issues , no numbness , no tingling . and i've never passed out in my life"
+    },
+    {
+      "section": "S",
+      "text": "Recently he has been bumping into door frames.",
+      "quote": "for some reason recently i seem to be bumping into door frames"
+    },
+    {
+      "section": "S",
+      "text": "He does not think he has noticed any change in vision or balance, and his eyes were checked in the fall.",
+      "quote": "no i do n't think so . my eyes were checked in the fall"
+    },
+    {
+      "section": "S",
+      "text": "He has no medical problems and takes no medications; he tried Tylenol a few times for the headaches without effect and stopped.",
+      "quote": "i do n't have any medical problems and i do n't take any medicines . i tried tylenol a few times for the headaches but it did n't work , so i stopped"
+    },
+    {
+      "section": "S",
+      "text": "Family history is unknown because he was adopted.",
+      "quote": "i was adopted so i really have no idea"
+    },
+    {
+      "section": "S",
+      "text": "He works as a computer programmer and has been married for 25 years.",
+      "quote": "i work as a computer programmer and i've been married for 25 years"
+    },
+    {
+      "section": "S",
+      "text": "He does not drink alcohol, smoke, or use recreational drugs, and never has.",
+      "quote": "i do n't do any of those and never have"
+    },
+    {
+      "section": "O",
+      "text": "Labs dated 3/3/21 including CBC, UNEs, coagulation and CRP were all normal.",
+      "quote": "i personally reviewed the labs dated 3/3/21 including cbc , unes , uh , coagulation , and crp . all were normal"
+    },
+    {
+      "section": "O",
+      "text": "Pituitary hormone profile showed a low TSH with all other results normal.",
+      "quote": "pituitary hormone profile demonstrates a low tsh , all other results were normal"
+    },
+    {
+      "section": "O",
+      "text": "MRI brain with contrast from 3/4/21 shows a pituitary lesion with elevation and compression of the optic chiasm; ventricles are normal in size and no other abnormalities are noted.",
+      "quote": "the mri reveals a pituitary lesion with elevation and compression of the optic chiasm . the ventricles are normal in size and no other abnormalities are lo- are noted"
+    },
+    {
+      "section": "O",
+      "text": "On MRI the mass is well defined and presses on the optic chiasm.",
+      "quote": "here you can see it's a well defined mass . and it's pressing right here on what we call the optic chiasm"
+    },
+    {
+      "section": "O",
+      "text": "The patient is alert and oriented to time, place and person, with appropriate affect and fluent speech.",
+      "quote": "the patient is alert , oriented to time , place , and person . affect is appropriate and speech is fluent"
+    },
+    {
+      "section": "O",
+      "text": "Cranial nerve examination is grossly intact, with no focal motor or sensory deficit in the upper or lower extremities.",
+      "quote": "cranial nerve examination is grossly intact . no focal , motor , or sensory deficit in the upper or lower extremities"
+    },
+    {
+      "section": "O",
+      "text": "Visual acuity and eye movements are normal and pupils are equal and reactive.",
+      "quote": "visual acuity and eye movements are normal . pupils are equal and reactive"
+    },
+    {
+      "section": "O",
+      "text": "Visual field testing reveals bitemporal hemianopia; color vision is normal.",
+      "quote": "visual field testing reveals bitemporal hemianopia . and color vision is normal"
+    },
+    {
+      "section": "A",
+      "text": "Pituitary adenoma, benign appearing, incidentally discovered during workup for worsening headaches.",
+      "quote": "diagnosis will be pituitary adenoma . mr . ward is a very pleasant 52-year-old male who has benign appearing pituitary adenoma , incidentally discovered during workup for worsening headaches"
+    },
+    {
+      "section": "A",
+      "text": "He is symptomatic with clinical and radiographic evidence of optic chiasmal compression, which explains his bumping into door frames.",
+      "quote": "he is symptomatic with clinical and radiographical evidence of optic chiasmal compression ... and explains why you have been bumping into door frames"
+    },
+    {
+      "section": "A",
+      "text": "Pathology of the removed adenoma is needed to confirm the diagnosis.",
+      "quote": "there's no way to be sure without sending the removed adenoma to pathology to make the diagnosis , which we will do"
+    },
+    {
+      "section": "P",
+      "text": "Surgical intervention to excise and decompress the pituitary fossa is indicated, as surgery is the only option.",
+      "quote": "surgical intervention to excise and decompress the pituitary fossa is indicated"
+    },
+    {
+      "section": "P",
+      "text": "Surgery will be a transsphenoidal approach through the sphenoid sinus, which is minimally invasive.",
+      "quote": "we would do what's called a transsphenoidal approach to do the surgery . this is minimally invasive and we go through the sphenoid sinus"
+    },
+    {
+      "section": "P",
+      "text": "Risks were discussed, including anesthesia risks (heart attack, stroke, death) and surgical risks (infection, need for further surgery, spinal fluid leak or wound infection possibly requiring prolonged hospitalization or additional procedure, seizure, stroke, permanent numbness, weakness, difficulty speaking, or death). The patient wishes to proceed.",
+      "quote": "risk of anesthesia including but not limited to the risk of heart attack , stroke , and death . risk of surgery include infection ... well i guess we have to do it regardless"
+    },
+    {
+      "section": "P",
+      "text": "Refer to the eye doctor for a full exam and a pre-surgery visual field test to map peripheral vision, to be compared after surgery to monitor vision improvement; the eye doctor visit may occur after surgery.",
+      "quote": "i'm gon na refer you to the eye doctor for a full exam and they'll do what's called visual field test ... you may not be able to see the eye doctor until after surgery"
+    },
+    {
+      "section": "P",
+      "text": "He will see the surgery scheduler, Deborah, on the way out to schedule surgery fairly quickly and arrange the visual field test today or tomorrow.",
+      "quote": "i will have you see our surgery scheduler , deborah , on the way out to get you set up . we will get this scheduled fairly quickly"
+    },
+    {
+      "section": "P",
+      "text": "The patient was advised to call with any questions.",
+      "quote": "please call if you think of any questions"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Vital signs",
+    "Review of systems beyond neurological symptoms",
+    "Surgical history",
+    "Date of surgery",
+    "Medications for headache management",
+    "Post-operative follow-up interval",
+    "Endocrine follow-up or hormone replacement plan"
+  ]
+}

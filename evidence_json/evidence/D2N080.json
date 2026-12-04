@@ -1,0 +1,149 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Andrea presents with left knee pain, not right knee pain as first stated.",
+      "quote": "it's not the right knee it's the left knee"
+    },
+    {
+      "section": "S",
+      "text": "The knee occasionally gives out when she walks, less than once a day, and she usually catches herself.",
+      "quote": "it just happens occasionally less than once a day when i'm walking all of a sudden it is kind of like gives out and i think here i'm going to fall but i usually catch myself"
+    },
+    {
+      "section": "S",
+      "text": "Holding a grocery cart helps. The episodes come and go and pass about as quickly as they come.",
+      "quote": "lot of times i have to hold a grocery cart and that helps a lot so it comes and goes and it it passes just about as quickly as it comes"
+    },
+    {
+      "section": "S",
+      "text": "She describes the pain as internal, involving the whole kneecap.",
+      "quote": "internally and it it just the whole kneecap fades"
+    },
+    {
+      "section": "S",
+      "text": "She did not hear or feel a pop and cannot recall any injury to the knee.",
+      "quote": "no not that i can recall"
+    },
+    {
+      "section": "S",
+      "text": "She has taken nothing for the pain because it does not last long.",
+      "quote": "no because it does n't last that long"
+    },
+    {
+      "section": "S",
+      "text": "The knee is not really interfering with her activities. She has a trip planned to Columbus, Georgia in the next month and will not take the chance of line dancing because of the knee.",
+      "quote": "i've got a trip planned here in the next month or so and we are going down to columbus georgia ... not gon na take the chance"
+    },
+    {
+      "section": "S",
+      "text": "She declined a cane because she would not be able to keep track of it.",
+      "quote": "i would n't be able to keep track of it so no no pain"
+    },
+    {
+      "section": "S",
+      "text": "She reports home blood pressures are about the same and think they run around 120/70.",
+      "quote": "i think it runs around one twenty over seventy somewhere along in there"
+    },
+    {
+      "section": "S",
+      "text": "She takes Farxiga, amlodipine, lisinopril and hydrochlorothiazide regularly at 8:30 in the morning and 8:30 at night.",
+      "quote": "i'm taking a farxiga and amlodipine ... and lisinopril and the hydrochlorothiazide"
+    },
+    {
+      "section": "S",
+      "text": "Her fasting morning blood sugars have been running a little higher, at about 130.",
+      "quote": "my blood sugar has been running a little higher at about one thirty"
+    },
+    {
+      "section": "S",
+      "text": "She takes metformin morning and night and usually eats dinner by six.",
+      "quote": "yes yes that's along with the blood pressure medicine morning and night ... no we usually eat by six"
+    },
+    {
+      "section": "O",
+      "text": "Vitals: temperature 98.2, pulse 72, respirations 16, blood pressure 122/70.",
+      "quote": "your temperature is ninety eight . two your pulse is seventy two respirations are sixteen blood pressure is one twenty two over seventy"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows regular rate and rhythm with a slight 2/6 systolic ejection murmur at the left base.",
+      "quote": "it's a nice regular rate and rhythm but i appreciate a slight two over six systolic ejection murmur at the left base here"
+    },
+    {
+      "section": "O",
+      "text": "Lungs are clear to auscultation bilaterally.",
+      "quote": "your lungs are clear to auscultation bilaterally"
+    },
+    {
+      "section": "O",
+      "text": "Knee exam shows no ecchymosis, edema or effusion, and no pain to palpation of the left medial knee.",
+      "quote": "no ecchymosis or edema no effusion no pain to palpation of the of the left medial knee"
+    },
+    {
+      "section": "O",
+      "text": "Range of motion is not decreased, and varus and valgus testing is negative.",
+      "quote": "no decreased range of motion negative varus and valgus test"
+    },
+    {
+      "section": "O",
+      "text": "Left knee x-ray shows no evidence of fracture or bony abnormality.",
+      "quote": "which showed no evidence of fracture or bony abnormality"
+    },
+    {
+      "section": "A",
+      "text": "Left knee pain, likely arthritis.",
+      "quote": "your left knee pain i think you just have some arthritis in that"
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, with a heart murmur to be evaluated.",
+      "quote": "for your second problem the hypertension"
+    },
+    {
+      "section": "A",
+      "text": "Diabetes mellitus.",
+      "quote": "for the diabetes mellitus i wan na order a hemoglobin a1c"
+    },
+    {
+      "section": "P",
+      "text": "Start meloxicam 15 mg daily for the left knee.",
+      "quote": "i want to prescribe some meloxicam fifteen milligrams a day"
+    },
+    {
+      "section": "P",
+      "text": "Possible physical therapy to strengthen the muscles around the knee.",
+      "quote": "we might do some physical therapy for that just to strengthen the muscles around that area"
+    },
+    {
+      "section": "P",
+      "text": "Continue lisinopril 20 mg daily.",
+      "quote": "i wan na continue the lisinopril at twenty milligrams a day"
+    },
+    {
+      "section": "P",
+      "text": "Order an echocardiogram to evaluate the heart murmur.",
+      "quote": "order an echocardiogram just to evaluate that heart murmur"
+    },
+    {
+      "section": "P",
+      "text": "Order a hemoglobin A1c to see whether metformin needs adjustment, and a lipid panel.",
+      "quote": "order a hemoglobin a1c to see if we need to make any adjustments to your metformin and i'm also gon na order a lipid panel"
+    },
+    {
+      "section": "P",
+      "text": "The nurse will schedule the echocardiogram.",
+      "quote": "i will have my nurse come in and we will get that set up"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Duration or onset of the knee symptoms",
+    "Medication doses other than lisinopril and meloxicam",
+    "Past medical and surgical history",
+    "Family and social history",
+    "Follow-up interval",
+    "Lipid panel and A1c timing",
+    "Prior A1c or lipid results"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Logan is a 58-year-old male with a past medical history of type 2 diabetes, hypertension, and osteoarthritis who presents with back pain.",
+      "quote": "logan is a 58 year old male , with a past medical history significant for diabetes type 2 , hypertension , osteoarthritis , who presents today with some back pain ."
+    },
+    {
+      "section": "S",
+      "text": "He developed low back pain after lifting boxes that were too heavy too quickly while helping his daughter.",
+      "quote": "we were helping my daughter with some heavy equipment and lifted some boxes a little too quickly , and they were a little too heavy ."
+    },
+    {
+      "section": "S",
+      "text": "He thought he heard a pop when he moved and had to lie down for about an hour before the pain eased; it has been stiff since. The onset was Saturday morning.",
+      "quote": "i thought i heard a pop when i moved and i had to lie down for about an hour before it actually relieved the pain . and then it's been a little stiff ever since ."
+    },
+    {
+      "section": "S",
+      "text": "The pain is in the lower back.",
+      "quote": "my lower back ."
+    },
+    {
+      "section": "S",
+      "text": "He took Tylenol, ibuprofen, and used icy heat on the area without much help.",
+      "quote": "i took some tylenol , i took some ibuprofen , i used a little bit of icy heat on the spot but it really did n't seem to help ."
+    },
+    {
+      "section": "S",
+      "text": "He had tingling in the toes of his right foot until Sunday afternoon, then it resolved.",
+      "quote": "i felt some tingling in my toes on my right foot until about sunday afternoon . and then that seemed to go away ."
+    },
+    {
+      "section": "S",
+      "text": "He has difficulty finding a comfortable position for sleeping; lying on his right side helps a little.",
+      "quote": "it's really tough to find a comfortable spot sleeping at night . i would- i tend to lie on my right side and that seemed to help a little bit ?"
+    },
+    {
+      "section": "S",
+      "text": "Regarding diabetes, his diet has been poor recently while helping his daughter, with no home-cooked meals in weeks, and he feels he needs to clean up his eating for a couple of weeks; otherwise eating has been pretty good.",
+      "quote": "haven't had a home cooked meal in weeks, our diets were less than stellar . ... i think i need to go clean for a couple of weeks . but other than that , it was been- it's been pretty good eating ."
+    },
+    {
+      "section": "S",
+      "text": "He checks his blood pressure at home during the week but tends to forget on weekends; he feels it has been under control for the most part and he is taking his medication.",
+      "quote": "i'm good about it during the week while i am at home working, but on the weekends when i'm out of the house i tend to forget ."
+    },
+    {
+      "section": "S",
+      "text": "His knee osteoarthritis is aggravated occasionally with running too much or lifting heavy boxes, but has been okay.",
+      "quote": "it gets aggravated every once in a while . if i- maybe if i run too much or if i've lift boxes that are a little too heavy , i start to feel the strain . but it's been okay ."
+    },
+    {
+      "section": "S",
+      "text": "He denies chest pain, nausea, vomiting, fever, and chills.",
+      "quote": "no . no none whatsoever ."
+    },
+    {
+      "section": "O",
+      "text": "Blood pressure is mildly elevated in the office, and home readings run somewhat high.",
+      "quote": "your blood pressure's a little elevated here in the office ... they do run a little bit on the high side"
+    },
+    {
+      "section": "O",
+      "text": "Cardiac exam reveals a 2/6 systolic heart murmur, which is previously known and sounds stable.",
+      "quote": "i do hear a slight 2 out of 6 s- s- systolic heart murmur . ... which you've had in the past ."
+    },
+    {
+      "section": "O",
+      "text": "Back exam shows pain to palpation of the lumbar spine and pain with flexion and extension; straight leg raise is negative.",
+      "quote": "you do have some pain to palpation of the lumbar spine . and you have pain with flexion and extension of the back . and you have a negative straight leg raise"
+    },
+    {
+      "section": "O",
+      "text": "Hemoglobin A1c is elevated at 8.",
+      "quote": "your hemoglobin a1c is a little elevated at eight ."
+    },
+    {
+      "section": "O",
+      "text": "Back x-ray is normal with good bony alignment and no fracture.",
+      "quote": "this looks like a normal x-ray . there's good bony alignment , there's normal uh- there's no fracture present ."
+    },
+    {
+      "section": "A",
+      "text": "Lumbar strain from lifting.",
+      "quote": "i think you have a lumbar strain from the lifting ."
+    },
+    {
+      "section": "A",
+      "text": "Type 2 diabetes, not well controlled.",
+      "quote": "i think it's a little under- out of control ."
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, needing better control.",
+      "quote": "i think we need to get it under better control ."
+    },
+    {
+      "section": "A",
+      "text": "Osteoarthritis of the knee, being monitored well by the patient, with no further workup needed now.",
+      "quote": "you were doing a really good job , in terms of you know what , monitoring your knee"
+    },
+    {
+      "section": "P",
+      "text": "Start meloxicam 15 mg once a day for the lumbar strain.",
+      "quote": "we can prescribe you some meloxicam 15 mg once a day ."
+    },
+    {
+      "section": "P",
+      "text": "Continue icing, avoid strenuous activity, and refer to physical therapy.",
+      "quote": "i want you to continue to ice it , okay . i want you to try to avoid any strenuous activity and we can go ahead and- and refer you to physical therapy-"
+    },
+    {
+      "section": "P",
+      "text": "Increase metformin to 1000 mg twice a day.",
+      "quote": "i want to increase the metformin to 1000 mg twice a day ."
+    },
+    {
+      "section": "P",
+      "text": "Repeat hemoglobin A1c in about 6 months.",
+      "quote": "i'm going to repeat a hemoglobin a1c in about 6 months"
+    },
+    {
+      "section": "P",
+      "text": "Increase lisinopril from 10 mg to 20 mg daily.",
+      "quote": "increase the lisinopril from 10 mg to 20 mg a day ."
+    },
+    {
+      "section": "P",
+      "text": "No further workup of the osteoarthritis at this time.",
+      "quote": "i do n't think we need to do any- any further , you know , work up of that at this time"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full current medication list",
+    "Vital sign values other than described as elevated",
+    "Social history (smoking, alcohol)",
+    "Family history",
+    "Follow-up appointment timing for back pain or hypertension",
+    "Return precautions",
+    "Lung exam findings",
+    "Neurologic exam findings besides straight leg raise"
+  ]
+}

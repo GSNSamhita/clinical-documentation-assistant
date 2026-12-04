@@ -1,0 +1,6 @@
+{
+  "encounter_id": "D2N074",
+  "method": "fewshot",
+  "model": "claude-opus-5-5",
+  "mistakes": []
+}

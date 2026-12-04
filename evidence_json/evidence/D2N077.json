@@ -1,0 +1,129 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Diana presents with right wrist pain after a fall.",
+      "quote": "it's my right one of course"
+    },
+    {
+      "section": "S",
+      "text": "She slipped while walking on the stairs doing laundry and put her arms out to catch herself. Her wrist then started to hurt badly and became very swollen.",
+      "quote": "i slipped and i tried to catch myself and i put my arms out to catch myself and then all of a sudden i just my wrist started to hurt real bad and it got real swollen"
+    },
+    {
+      "section": "S",
+      "text": "The injury occurred yesterday morning.",
+      "quote": "this happened yesterday morning"
+    },
+    {
+      "section": "S",
+      "text": "She has not injured this arm before.",
+      "quote": "no i have not"
+    },
+    {
+      "section": "S",
+      "text": "She rates the pain as 9 out of 10, localized along the wrist without radiation.",
+      "quote": "gosh it's like a nine ... it's just really along my wrist"
+    },
+    {
+      "section": "S",
+      "text": "She has tried ice, an Ace wrap and ibuprofen, which helps a little.",
+      "quote": "i put ice on it and then i you know i even i have a ace wrap at home i try to do that ... i took some ibuprofen but it helps a little bit"
+    },
+    {
+      "section": "S",
+      "text": "She reports a little tingling but can still feel her fingers.",
+      "quote": "i can like i can feel it my fingers still ... maybe a little bit of tingling"
+    },
+    {
+      "section": "S",
+      "text": "Pain is very bad with any movement. It feels better when the wrist is kept at about typing level, resting on a pillow and straight.",
+      "quote": "it's just really really bad when i move it all ... i just put it on a pillow and i just let it stay straight like i feel better"
+    },
+    {
+      "section": "S",
+      "text": "She is going on vacation in a month for a couple of weeks.",
+      "quote": "i'm going a vacation in a month so ... it's only for like a couple weeks"
+    },
+    {
+      "section": "O",
+      "text": "Head and neck exam shows no adenopathy, thyromegaly or carotid bruit.",
+      "quote": "i do n't appreciate any like adenopathy no thyromegaly no no carotid bruit"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows no murmur, rub or gallop. Lungs are clear bilaterally.",
+      "quote": "i do n't appreciate any murmur no rub no gallop your lungs are clear to auscultation bilaterally"
+    },
+    {
+      "section": "O",
+      "text": "Lower legs have palpable pulses and no edema. Upper extremities show normal range of movement apart from the right wrist.",
+      "quote": "you have palpable pulses no lower edema your shoulders every like your upper extremities i see normal range of movement"
+    },
+    {
+      "section": "O",
+      "text": "The right wrist is tender on both the inside and outside. Flexion, extension, radial deviation and lateral movement are painful, and she can make only a loose fist.",
+      "quote": "when i push on the inside here does it hurt ... wrist abduction adduction positive for pain on movement are you able to make a fist"
+    },
+    {
+      "section": "O",
+      "text": "Metacarpals are intact. There is obvious swelling and bruising with tenderness on palpation throughout, and bony crepitus suggesting fracture.",
+      "quote": "metacarpals intact noticed some obvious swelling ecchymosis obvious swelling and bruising tenderness on palpation throughout there is evidence of potential fracture feeling some bony crepitus"
+    },
+    {
+      "section": "O",
+      "text": "Blood pressure is about 140/70, mildly elevated and likely related to pain. Heart rate is about 80 beats per minute, temperature is 97.2 with no fever, and respiratory rate is about 20.",
+      "quote": "a hundred and forty over over seventy ... about like eighty beats a minute you are not running a fever so that's great look at ninety ninety seven . two your respiratory rate is pretty normal at like twenty"
+    },
+    {
+      "section": "O",
+      "text": "X-ray is positive for a Colles' fracture.",
+      "quote": "you are positive for what we call a colles' fracture"
+    },
+    {
+      "section": "O",
+      "text": "The fracture appears extra-articular with an ulnar styloid fracture present.",
+      "quote": "the fracture appears extra-articular and usually proximal to the radial ulnar joint ... ulnar styloid fracture is present"
+    },
+    {
+      "section": "A",
+      "text": "Right Colles' fracture of the wrist.",
+      "quote": "for your primary diagnosis of a colles' fracture"
+    },
+    {
+      "section": "P",
+      "text": "She will be braced today and will wear the brace for about six weeks.",
+      "quote": "we're gon na brace your arm ... you're gon na be wearing the brace for about six weeks"
+    },
+    {
+      "section": "P",
+      "text": "Surgery is recommended as soon as possible to straighten the wrist and hold it with screws. It is a routine procedure with an overnight stay.",
+      "quote": "i think the best course of action is gon na be for surgery ... get your wrist straight and then like put screws in to make sure that we hold it in place"
+    },
+    {
+      "section": "P",
+      "text": "Start Ultram 50 mg every six hours for pain.",
+      "quote": "i wan na put you on fifty milligrams of ultram every six hours"
+    },
+    {
+      "section": "P",
+      "text": "Physical therapy starts a few weeks after surgery, probably three times a week, after an assessment.",
+      "quote": "get you into physical therapy a few weeks after surgery ... probably three times a week"
+    },
+    {
+      "section": "P",
+      "text": "She will return in a month for a checkup, when vacation travel will be reassessed. She may need to postpone the vacation depending on physical therapy.",
+      "quote": "in a month we come you come back let's do a checkup again see where we are at and then we can assess whether or not this is something that i would recommend you do"
+    }
+  ],
+  "not_stated": [
+    "allergies",
+    "current medication list",
+    "past medical and surgical history",
+    "social history",
+    "exact surgery date",
+    "neurovascular exam of the hand",
+    "review of other systems",
+    "patient hand dominance"
+  ]
+}

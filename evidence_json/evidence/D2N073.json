@@ -1,0 +1,149 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Ms. Cooper is a new patient referred by Diane Nelson for long-standing iron deficiency anemia.",
+      "quote": "ms. cooper is a new patient who was referred by diane nelson for a long-standing iron deficiency anemia"
+    },
+    {
+      "section": "S",
+      "text": "She tried to donate blood around December and was told she was anemic.",
+      "quote": "recently i tried to donate blood , around december i think , and they told me i was anemic"
+    },
+    {
+      "section": "S",
+      "text": "She has been anemic since age 13 and reports that her doctors have not told her why.",
+      "quote": "i've been anemic since i was 13 years old"
+    },
+    {
+      "section": "S",
+      "text": "She reports fatigue often during the day, and feverishness with chills at times.",
+      "quote": "i have been feeling fatigued often during the day , and even feverish with chills at times"
+    },
+    {
+      "section": "S",
+      "text": "She reports shortness of breath and wheezing when she tries to be active.",
+      "quote": "when i try to be active i like i ca n't catch my breath and i feel like i'm wheezing"
+    },
+    {
+      "section": "S",
+      "text": "She reports headaches that are not typical for her.",
+      "quote": "i've had some headaches too , which is not like me"
+    },
+    {
+      "section": "S",
+      "text": "She reports feeling cold easily and having to bundle up.",
+      "quote": "i also get cold so easily . it's annoying . i feel like i have to really bundle up"
+    },
+    {
+      "section": "S",
+      "text": "She reports that her anxiety and depression have been getting worse lately.",
+      "quote": "my anxiety and depression feel like it has been getting worse lately"
+    },
+    {
+      "section": "S",
+      "text": "She had heavy periods until a hysterectomy in 1996.",
+      "quote": "i did have heavy periods until i had a hysterectomy in 1996"
+    },
+    {
+      "section": "S",
+      "text": "Her last colonoscopy was about five to six years ago, with no polyps, and she was told to return in 10 years.",
+      "quote": "about five to six years ago . ... no . they said they'd see me in 10 years ."
+    },
+    {
+      "section": "S",
+      "text": "She has no pacemaker or defibrillator, sleep apnea, or nighttime oxygen use.",
+      "quote": "do you have a pacemaker or defibrillator , or have sleep apnea , or use oxygen at night ? ... no ."
+    },
+    {
+      "section": "S",
+      "text": "She drinks alcohol only once or twice a year.",
+      "quote": "yeah , but only once or twice a year"
+    },
+    {
+      "section": "S",
+      "text": "She has restarted ferrous sulfate 25 mg tablets twice daily, one in the morning and one in the evening, after about a year off iron pills.",
+      "quote": "i already started taking my iron pills which i have not taken in about a year . ... i'm taking 25 milligram tablets , twice daily ."
+    },
+    {
+      "section": "S",
+      "text": "She also takes over-the-counter vitamin B12.",
+      "quote": "i take vitamin b12 , just the over the counter stuff"
+    },
+    {
+      "section": "S",
+      "text": "She has had no issues with sedation in the past, only sleepiness afterwards.",
+      "quote": "no , i was just sleepy afterwards"
+    },
+    {
+      "section": "O",
+      "text": "On abdominal exam she had no tenderness.",
+      "quote": "is there any tenderness where i'm pressing ? ... no ."
+    },
+    {
+      "section": "O",
+      "text": "Physical exam is normal without significant findings.",
+      "quote": "your physical exam is normal without any significant findings"
+    },
+    {
+      "section": "O",
+      "text": "Follow-up blood work on 01/20/20 showed a low hemoglobin, stable hematocrit and normal iron labs, although ferritin was low.",
+      "quote": "her followup blood work on 01/20/20 was revealed a low hemoglobin , stable hematocrit and normal iron labs , although ferritin was low"
+    },
+    {
+      "section": "A",
+      "text": "65-year-old female with iron deficiency anemia diagnosed in 12-2019, who was unable to donate blood.",
+      "quote": "pleasant 65 year old female who was diagnosed with iron deficiency anemia in 12-2019 , and w- and was unable to donate blood"
+    },
+    {
+      "section": "A",
+      "text": "Anemia with symptoms raises suspicion for internal bleeding, and a GI source needs to be assessed.",
+      "quote": "often when we initially see anemia and your host of symptoms , we suspect internal bleeding"
+    },
+    {
+      "section": "P",
+      "text": "Schedule an upper endoscopy (EGD) and colonoscopy to assess for potential sources of anemia or GI bleed.",
+      "quote": "we will plan for an egd and a colonoscopy to assess for potential sources of anemia or gi bleed"
+    },
+    {
+      "section": "P",
+      "text": "She will receive a bowel prep and instructions ahead of the procedures.",
+      "quote": "we will give you a bowel prep to clean out your bowels ahead of time"
+    },
+    {
+      "section": "P",
+      "text": "If these tests are inconclusive or normal, capsule endoscopy will be considered.",
+      "quote": "if this is inconclusive , capsule endoscopy will be considered"
+    },
+    {
+      "section": "P",
+      "text": "Referral sent to Dr. Flores, hematologist, who will advise on intravenous iron or something to help her body store iron better.",
+      "quote": "we will send a referral to dr. flores who is is the hematologist"
+    },
+    {
+      "section": "P",
+      "text": "Continue iron pills, taking each dose with vitamin C in orange juice for about 8-12 weeks.",
+      "quote": "start taking your iron pills with orange juice . uh , the vitamin c will help you absorb the iron better . do this for about 8-12 weeks"
+    },
+    {
+      "section": "P",
+      "text": "Recheck CBC, iron, ferritin, B12, and folate after 12 weeks.",
+      "quote": "then recheck to the cbc , iron , ferritin , b12 , and folate"
+    },
+    {
+      "section": "P",
+      "text": "She should call with any questions or worsening symptoms.",
+      "quote": "call us if you have any questions or worsening symptoms"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full medication list beyond iron and B12",
+    "Vital signs",
+    "Specific exam details for heart and lungs",
+    "Past medical history beyond anemia and hysterectomy",
+    "Family history",
+    "Social history such as tobacco use",
+    "Review of systems details beyond those reported"
+  ]
+}

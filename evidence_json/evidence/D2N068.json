@@ -1,0 +1,142 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Brian is a 58-year-old male with a past medical history of congestive heart failure and hypertension who presents for follow-up of his chronic problems.",
+      "quote": "brian is a 58 year old male with a past medical history significant for congestive heart failure and hypertension , who presents today for follow-up of his chronic problems"
+    },
+    {
+      "section": "S",
+      "text": "He reports feeling out of sorts lately, with lack of energy, tiredness and fatigue, and occasional lightheadedness.",
+      "quote": "i just feel out of sorts lately"
+    },
+    {
+      "section": "S",
+      "text": "Symptoms have been present since Labor Day, about five weeks.",
+      "quote": "probably since labor day , so about five weeks or so"
+    },
+    {
+      "section": "S",
+      "text": "He feels bloated every once in a while.",
+      "quote": "i feel , i feel bloated every once in a while"
+    },
+    {
+      "section": "S",
+      "text": "He reports he is taking his medications.",
+      "quote": "uh , yes , i am ."
+    },
+    {
+      "section": "S",
+      "text": "Diet has been a struggle recently because of kitchen construction that began over Labor Day weekend, and they have eaten out a lot.",
+      "quote": "we began construction on our kitchen over labor day weekend , and it was ... hard to cook or prepare meals so we ate out a lot"
+    },
+    {
+      "section": "S",
+      "text": "He has shortness of breath only when exerting himself during projects.",
+      "quote": "just when i'm doing doing the projects"
+    },
+    {
+      "section": "S",
+      "text": "He reports slight chest cramps that resolve after about an hour, and a slight cough.",
+      "quote": "slight cramps . that seems to go away after about , maybe about an hour or so after i first feel it"
+    },
+    {
+      "section": "S",
+      "text": "He denies fever or chills, and nausea, vomiting or diarrhea.",
+      "quote": "have you had a fever or chills ? [patient] no ."
+    },
+    {
+      "section": "S",
+      "text": "He states he has been pretty good about watching his diet for his heart failure over the last year.",
+      "quote": "i've actually been pretty good about that ever since"
+    },
+    {
+      "section": "S",
+      "text": "He bought a blood pressure cuff and monitors his blood pressure regularly, and it has been pretty good.",
+      "quote": "i did , and we do mon- , i , i monitor it regularly"
+    },
+    {
+      "section": "O",
+      "text": "Vital signs in the office are good, including blood pressure, heart rate and oxygenation.",
+      "quote": "your blood pressure and your heart rate and your oxygenation all look really good"
+    },
+    {
+      "section": "O",
+      "text": "Jugular venous distention to about 8 cm.",
+      "quote": "i do appreciate some jugular venous distention to- ... to about eight centimeters"
+    },
+    {
+      "section": "O",
+      "text": "Heart exam shows a 3/6 systolic ejection murmur, which has been heard in the past.",
+      "quote": "i do appreciate a three out of six systolic ejection murmur , which we've heard in the past"
+    },
+    {
+      "section": "O",
+      "text": "Lung exam shows fine crackles at the bases bilaterally.",
+      "quote": "some fine crackles at the bases bilaterally"
+    },
+    {
+      "section": "O",
+      "text": "Lower extremities have 1+ pitting edema.",
+      "quote": "your lower extremities have , you know , 1+ pitting edema"
+    },
+    {
+      "section": "O",
+      "text": "Chest x-ray shows a little fluid in the lungs, which may be from his heart failure.",
+      "quote": "it does look like you have a little bit of fluid in your lungs there"
+    },
+    {
+      "section": "O",
+      "text": "Echocardiogram from about four months ago shows reduced pumping function at 45% and mitral regurgitation.",
+      "quote": "the pumping function of your heart is a little bit reduced at 45 % , and it also shows that leaky valve , the mitral regurgitation"
+    },
+    {
+      "section": "A",
+      "text": "Congestive heart failure with fluid retention.",
+      "quote": "for your congestive heart failure , i think you're retaining fluid"
+    },
+    {
+      "section": "A",
+      "text": "Hypertension, well managed at this time.",
+      "quote": "it looks like you're managing it well at this time"
+    },
+    {
+      "section": "P",
+      "text": "Increase Lasix to 80 mg once a day.",
+      "quote": "increase your lasix to 80 mg once a day"
+    },
+    {
+      "section": "P",
+      "text": "Weigh himself every day and call if he gains more weight or has symptoms of shortness of breath.",
+      "quote": "i want you to weigh yourself every day . i want you to call me if you're gaining more weight ."
+    },
+    {
+      "section": "P",
+      "text": "Order a repeat echocardiogram.",
+      "quote": "i wan na go ahead and order another echocardiogram"
+    },
+    {
+      "section": "P",
+      "text": "Continue lisinopril 20 mg a day.",
+      "quote": "continue with the lisinopril 20 mg a day"
+    },
+    {
+      "section": "P",
+      "text": "Continue recording blood pressures at home and report them via the patient portal if elevated.",
+      "quote": "continue to record your blood pressures at home , and report them to me in the patient portal if you see they're getting elevated"
+    },
+    {
+      "section": "P",
+      "text": "The doctor will be in touch after test results are available.",
+      "quote": "i'm gon na be in touch with you after we get your test results"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Full medication list beyond Lasix and lisinopril",
+    "Specific vital sign values",
+    "Social history such as tobacco or alcohol use",
+    "Family history",
+    "Timing of follow-up visit"
+  ]
+}

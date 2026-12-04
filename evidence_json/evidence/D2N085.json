@@ -1,0 +1,118 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Russell presents with sharp pain on the right side of the abdomen below the ribs for the last several days.",
+      "quote": "i've been having this sharp pain on the right side of my abdomen below my ribs for the last several days"
+    },
+    {
+      "section": "S",
+      "text": "His primary care doctor ordered a CT scan, which showed a kidney stone, and referred him to a urologist.",
+      "quote": "they ordered a cat scan and said i had a kidney stone and sent me to see a urologist"
+    },
+    {
+      "section": "S",
+      "text": "The pain radiates to the lower abdomen and groin.",
+      "quote": "it feels like it goes to my lower abdomen in into my groin"
+    },
+    {
+      "section": "S",
+      "text": "The pain is intermittent and pretty bad when it comes, and he cannot find a comfortable position.",
+      "quote": "it comes and goes when it comes it's it's pretty it's pretty bad i feel like i ca n't find a comfortable position"
+    },
+    {
+      "section": "S",
+      "text": "He has a mild burning sensation with urination.",
+      "quote": "yeah it kinda burns a little bit"
+    },
+    {
+      "section": "S",
+      "text": "He does not think there is frank blood in the urine, but the urine looks a little dark sometimes.",
+      "quote": "i do n't think there is any you know frank blood but the urine looks a little dark sometimes"
+    },
+    {
+      "section": "S",
+      "text": "He has taken Tylenol without much relief.",
+      "quote": "i have taken some tylenol but it has n't really helped"
+    },
+    {
+      "section": "S",
+      "text": "He feels nauseated but is not vomiting.",
+      "quote": "i feel nauseated but i'm not vomiting"
+    },
+    {
+      "section": "S",
+      "text": "His father had kidney stones.",
+      "quote": "yes my father had them"
+    },
+    {
+      "section": "S",
+      "text": "He has had kidney stones before and was able to pass them, but this one is taking much longer.",
+      "quote": "i've had them but i've been able to pass them but this is taking a lot longer"
+    },
+    {
+      "section": "O",
+      "text": "Abdominal exam shows no tenderness to palpation, no rebound or guarding, and no peritoneal signs.",
+      "quote": "there is no tenderness to palpation there is no evidence of any rebound or guarding there is no peritoneal signs"
+    },
+    {
+      "section": "O",
+      "text": "There is positive CVA tenderness on the right flank.",
+      "quote": "there is positive cva tenderness on the right flank"
+    },
+    {
+      "section": "O",
+      "text": "CT scan of the abdomen shows a .5 cm kidney stone in the proximal right ureter.",
+      "quote": "it does show a . five centimeter kidney stone located in the proximal right ureter"
+    },
+    {
+      "section": "O",
+      "text": "There is no evidence of hydronephrosis.",
+      "quote": "there's no evidence of what we call hydronephrosis"
+    },
+    {
+      "section": "A",
+      "text": "Acute nephrolithiasis (kidney stone), with a proximal right ureteral stone.",
+      "quote": "for your first problem of this acute nephrolithiasis or kidney stone"
+    },
+    {
+      "section": "P",
+      "text": "Push fluids to help pass the stone.",
+      "quote": "i wan na go ahead and recommend that you push fluids to help facilitate urination and peeing to help pass the stone"
+    },
+    {
+      "section": "P",
+      "text": "Prescribe oxycodone 5 mg every 6 to 8 hours as needed for pain, and he may continue to alternate with Tylenol.",
+      "quote": "i'm going to prescribe oxycodone five milligrams every six to eight hours as needed for pain you can continue to alternate that with some tylenol"
+    },
+    {
+      "section": "P",
+      "text": "Provide a strainer to strain the urine so the stone can be seen and sent for testing if it passes.",
+      "quote": "i'm going to give you a strainer that you can use to strain your urine so that we can see it see the stone when it passes and we can send it for some some tests"
+    },
+    {
+      "section": "P",
+      "text": "Order a basic metabolic panel, a urinalysis and a urine culture.",
+      "quote": "i'm also gon na order what we call a basic metabolic panel a urinalysis and a urine culture"
+    },
+    {
+      "section": "P",
+      "text": "Follow up in one to two weeks; if symptoms persist, discuss further treatment such as lithotripsy or ureteroscopy.",
+      "quote": "i wan na see you again in one to two weeks and if you're still having symptoms we'll have to discuss further treatment such as lithotripsy"
+    },
+    {
+      "section": "P",
+      "text": "He should contact the office if symptoms worsen.",
+      "quote": "i want you to contact me if you're having worsening symptoms"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Current medication list",
+    "Past medical and surgical history",
+    "Vital signs",
+    "Social history",
+    "Fever and chills (question asked, answer not clearly given)",
+    "Specific timing of the primary care visit and CT scan"
+  ]
+}

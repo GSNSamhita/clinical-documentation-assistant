@@ -1,0 +1,81 @@
+method,encounter_id,unsupported_numbers,unsupported_drugs,n_flags
+basic,D2N068,2,,1
+basic,D2N069,1 3 4 5,,4
+basic,D2N070,1 4 5 8.0,,4
+basic,D2N071,1 3,fluoxetine,3
+basic,D2N072,1 2 3 5,,4
+basic,D2N073,2 4 2020,,3
+basic,D2N074,2,,1
+basic,D2N075,1 52,,2
+basic,D2N076,,,0
+basic,D2N077,4 5 70 80 97.2 140,,6
+basic,D2N078,70 150 300 800,,4
+basic,D2N079,1 4 5,,3
+basic,D2N080,3 4 16 70 72 98.2 120 122 130,,9
+basic,D2N081,1 4.4 45,,3
+basic,D2N082,3,,1
+basic,D2N083,1 2 5 600,,4
+basic,D2N084,4 55 72 90 128 200,,6
+basic,D2N085,0.5,,1
+basic,D2N086,6.7 13 99.7 300 500 600,,6
+basic,D2N087,67 70 98.4 120 122 1000,,6
+evidence,D2N068,,,0
+evidence,D2N069,,,0
+evidence,D2N070,,,0
+evidence,D2N071,,,0
+evidence,D2N072,,,0
+evidence,D2N073,,,0
+evidence,D2N074,,,0
+evidence,D2N075,,,0
+evidence,D2N076,,,0
+evidence,D2N077,70 80 97.2 140,,4
+evidence,D2N078,70 150 800,,3
+evidence,D2N079,,,0
+evidence,D2N080,16 70 72 98.2 120 122 130,,7
+evidence,D2N081,45,,1
+evidence,D2N082,,,0
+evidence,D2N083,1 600,,2
+evidence,D2N084,55 72 90 128 200,,5
+evidence,D2N085,,,0
+evidence,D2N086,6.7 99.7 500 600,,4
+evidence,D2N087,67 70 98.4 120 122 1000,,6
+fewshot,D2N068,2,,1
+fewshot,D2N069,1,,1
+fewshot,D2N070,1 4,,2
+fewshot,D2N071,1 3,,2
+fewshot,D2N072,1,,1
+fewshot,D2N073,,,0
+fewshot,D2N074,2,,1
+fewshot,D2N075,51,,1
+fewshot,D2N076,7,,1
+fewshot,D2N077,70 80 97.2 140,,4
+fewshot,D2N078,70 150 300 800,,4
+fewshot,D2N079,,,0
+fewshot,D2N080,3 16 70 72 98.2 120 122 130,,8
+fewshot,D2N081,1 4.4 45,,3
+fewshot,D2N082,,,0
+fewshot,D2N083,1 600,,2
+fewshot,D2N084,55 72 90 128 200,,5
+fewshot,D2N085,0.5,,1
+fewshot,D2N086,6.7 13 99.7 300 400 500 600,,7
+fewshot,D2N087,67 70 98.4 120 122 1000,,6
+rule_based,D2N068,,,0
+rule_based,D2N069,,,0
+rule_based,D2N070,,,0
+rule_based,D2N071,,,0
+rule_based,D2N072,,,0
+rule_based,D2N073,,,0
+rule_based,D2N074,,,0
+rule_based,D2N075,,,0
+rule_based,D2N076,,,0
+rule_based,D2N077,,,0
+rule_based,D2N078,,,0
+rule_based,D2N079,,,0
+rule_based,D2N080,,,0
+rule_based,D2N081,,,0
+rule_based,D2N082,,,0
+rule_based,D2N083,,,0
+rule_based,D2N084,,,0
+rule_based,D2N085,,,0
+rule_based,D2N086,,,0
+rule_based,D2N087,,,0

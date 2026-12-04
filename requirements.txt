@@ -1,0 +1,7 @@
+anthropic
+pandas
+python-dotenv
+rouge-score
+bert-score
+matplotlib
+pytest

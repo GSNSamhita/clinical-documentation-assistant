@@ -1,0 +1,103 @@
+{
+  "sentences": [
+    {
+      "section": "S",
+      "text": "Wayne presents with left shoulder pain.",
+      "quote": "i'm doing okay aside from this left shoulder pain that i've been having"
+    },
+    {
+      "section": "S",
+      "text": "The pain has been present for about three weeks.",
+      "quote": "i think it's been about three weeks now"
+    },
+    {
+      "section": "S",
+      "text": "He cannot recall a specific injury. He has been doing a lot of work in his basement and wonders whether that contributed.",
+      "quote": "i ca n't think of that ... we've just been doing a lot of work in our basement"
+    },
+    {
+      "section": "S",
+      "text": "He gets occasional aches and pains but nothing that Tylenol cannot take care of.",
+      "quote": "i will get some aches and pains here and there but nothing that tylenol ca n't take care of"
+    },
+    {
+      "section": "S",
+      "text": "He has trouble reaching for or lifting objects and avoids reaching overhead because it hurts.",
+      "quote": "i have trouble when i'm trying to reach for something or lift any objects and i do n't even try to reach it for anything over my head because then it'll really hurt"
+    },
+    {
+      "section": "S",
+      "text": "The pain is constant and worsens with pressure. Lying on the shoulder at night is unbearable.",
+      "quote": "the pain is always there and then it gets worse like if i try to put any pressure on it it gets worse"
+    },
+    {
+      "section": "S",
+      "text": "He takes two extra strength Tylenol every six to eight hours, which takes the edge off but he still has some pain.",
+      "quote": "i've been taking two extra strength tylenol every six to eight hours ... it does take the edge off but i still have some pain"
+    },
+    {
+      "section": "S",
+      "text": "He reports no numbness or tingling.",
+      "quote": "no no numbness or tingling"
+    },
+    {
+      "section": "O",
+      "text": "Vitals were reviewed and looked good.",
+      "quote": "i did review your vitals everything here looks good"
+    },
+    {
+      "section": "O",
+      "text": "Left shoulder exam shows limited active and passive range of motion, which is painful.",
+      "quote": "on your left shoulder exam you have limited active and passive range of motion"
+    },
+    {
+      "section": "O",
+      "text": "There is tenderness of the greater tuberosity of the humerus, with no tenderness at the sternoclavicular or acromioclavicular joints. Hand grips are good.",
+      "quote": "there is tenderness of the greater tuberosity of the humerus but there is no tenderness at the sternoclavicular or acromioclavicular joints you have good hand grips"
+    },
+    {
+      "section": "O",
+      "text": "Neurovascular exam of the left arm shows capillary refill less than three seconds and sensation intact to light touch.",
+      "quote": "your capillary refill is less than three seconds and your sensation is intact to light touch"
+    },
+    {
+      "section": "O",
+      "text": "Left shoulder x-ray shows no fractures.",
+      "quote": "i reviewed the results and there are no fractures"
+    },
+    {
+      "section": "A",
+      "text": "Left shoulder pain, most likely due to rotator cuff tendinopathy.",
+      "quote": "for your problem of left shoulder pain your symptoms are most likely due to a rotator cuff tendinopathy"
+    },
+    {
+      "section": "P",
+      "text": "Order an MRI of the left shoulder to make sure nothing else is going on.",
+      "quote": "i will be ordering an mri for your left shoulder to be sure that there is nothing else going on with your shoulder"
+    },
+    {
+      "section": "P",
+      "text": "Refer to physical therapy for approximately six to eight weeks, and he may continue Tylenol.",
+      "quote": "i'm also going to refer you to physical therapy for approximately six to eight weeks and during that time you may also continue to take tylenol"
+    },
+    {
+      "section": "P",
+      "text": "If symptoms do not improve, a steroid injection of the shoulder can be considered.",
+      "quote": "if your symptoms do n't improve we can consider a steroid injection for your shoulder which can provide some relief"
+    },
+    {
+      "section": "P",
+      "text": "The nurse will provide educational materials on physical therapy, and a follow-up visit will be scheduled after he completes physical therapy.",
+      "quote": "she's also gon na give you some educational materials on the physical therapy and what to expect and and then go ahead and schedule a follow-up visit with me as well after you you do your physical therapy"
+    }
+  ],
+  "not_stated": [
+    "Allergies",
+    "Current medication list other than Tylenol",
+    "Past medical and surgical history",
+    "Specific vital sign values",
+    "Hand dominance",
+    "Family and social history",
+    "Review of systems beyond numbness and tingling"
+  ]
+}

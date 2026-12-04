@@ -1,0 +1,28 @@
+encounter_id,method,where_in_note,what_the_draft_says,what_the_conversation_or_clinician_note_says,kind,worry_level
+D2N068,fewshot,,,,none,
+D2N068,basic,plan,Lasix (dose prior to today not stated),increase your lasix to 80 mg once a day,missed,high
+D2N069,fewshot,,,,none,
+D2N070,fewshot,,,,none,
+D2N071,fewshot,,,,none,
+D2N072,fewshot,,,,none,
+D2N073,fewshot,,,,none,
+D2N074,fewshot,,,,none,
+D2N075,fewshot,,,,none,
+D2N076,fewshot,,,,none,
+D2N077,fewshot,,,,none,
+D2N078,fewshot,,,,none,
+D2N078,basic,plan,"**Medications:** Lisinopril 20 mg daily; ibuprofen (OTC, as needed)",i'm gon na prescribe you some ibuprofen eight hundred milligrams and you can take that twice a day and that's gon na help you with that swelling,missed,high
+D2N078,basic,objective,He reports pain with flexion and movement of the knee and with weight-bearing pressure,i would say that when i'm stationary i do n't really feel a lot of pain but if i start doing some mobility i would say probably a four five,made_up,low
+D2N079,fewshot,,,,none,
+D2N080,fewshot,,,,none,
+D2N081,fewshot,,,,none,
+D2N082,fewshot,,,,none,
+D2N083,fewshot,subjective,"the pain started over the past week, about 4 days ago",over the past week,made_up,medium
+D2N084,fewshot,objective,He was recently seen in the ED and diagnosed with congestive heart failure.,it looks like you you went into the er and looks like they said that your ankles were swelling a little bit too and did you have some shortness of breath,made_up,high
+D2N085,fewshot,,,,none,
+D2N086,fewshot,,,,none,
+D2N087,fewshot,,,,none,
+D2N087,basic,,,,none,
+D2N085,fewshot,subjective,He denies fever and chills.,Doctor asked any nausea vomiting any fever chills; patient answered only that he felt nauseated. Fever and chills not addressed.,made_up,medium
+D2N075,fewshot,subjective,51-year-old female,"Age not said; only DOB 2/21/1968, which makes her 52",made_up,low
+D2N087,basic,assessment,Type 2 diabetes mellitus,Conversation only says your diabetes; type never stated,made_up,low

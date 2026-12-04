@@ -1,0 +1,8 @@
+encounter_id,what_happened,what_the_draft_did,outcome,use_later
+D2N076,Transcript garbles 34 weeks plus 3 days as '34 and 3 week old',Wrote 'a former 34 and 3/7-week twin',Correct,Test case for garbled numbers; possible prompt example
+D2N073,Doctor said 'normal' in one place and 'inconclusive' in another; the clinician note kept only 'inconclusive',Wrote 'normal or inconclusive',Correct and more complete than the reference,Shows the reference note can be incomplete
+D2N082,Speaker labels swapped in the transcript,Facts came out correct,Correct,Test case for swapped labels
+D2N085,Speaker labels swapped in the transcript,Facts came out correct,Correct,Test case for swapped labels
+D2N068,Doctor said 'crackles at the bases bilaterally',Wrote 'bibasilar crackles',Correct (clinical wording),Not a mistake; keep consistent when labeling
+D2N082,Doctor said 'no tenderness as I push around',Wrote 'non-tender to palpation',Correct (clinical wording),Not a mistake; keep consistent when labeling
+D2N073,Doctor ordered tests and said 'normal' triggers a capsule endoscopy,Kept both conditions,Correct,Regression check after version 2
