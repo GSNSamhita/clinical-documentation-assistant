@@ -47,7 +47,7 @@ If you are unsure between two levels, pick the higher one and move on.
 - One row per mistake. If the same wrong fact appears twice in the draft, log it once.
 - If the AI added its own commentary (for example a "Documentation note for clinician review" at the end), log one row: kind = `made_up`, worry_level = `low`, where_in_note = `extra commentary`.
 - Keep the text in each row short. A few words is enough.
-- Do not go back and change earlier labels because of what you saw in a later draft. If your rules need to change, write the change at the bottom of this file with the date, and apply it from then on.
+- Do not go back and change earlier labels because of what you saw in a later draft.
 
 ## The columns in mistake_log.csv
 
