@@ -96,4 +96,3 @@ A copy of the data is included in `data/aci-bench/` (train.csv and valid.csv) un
 | 10 | `python -m src.count_mistakes` | Counts the mistakes I labeled by hand |
 | 11 | `python -m src.ai_judge --report` | Compares the AI judge with my labels |
 
-Notes that already exist are skipped, so a rerun does not repeat work.

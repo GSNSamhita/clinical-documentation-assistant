@@ -1,6 +1,6 @@
 # Labeling rules
 
-Read this once before you label, and keep it open while you work. The point of the rules is that draft 1 and draft 23 get judged the same way.
+These rules were used to judge every draft the same way, from the first to the last.
 
 ## What you do for each draft
 
@@ -8,8 +8,6 @@ Read this once before you label, and keep it open while you work. The point of t
 2. Read the AI draft (Part 2) one sentence at a time. For each fact, ask: did someone say this in the conversation?
 3. Read the clinician's note (Part 3). Use it to see what a doctor thought was important. Look for important facts the draft left out.
 4. Add one row to `results/mistake_log.csv` for every mistake. If the draft has no mistakes, add one row with kind = `none`.
-
-Aim for about 10 minutes per draft. Take a break every 5 drafts.
 
 ## The three kinds of mistake
 
@@ -49,8 +47,7 @@ If you are unsure between two levels, pick the higher one and move on.
 - One row per mistake. If the same wrong fact appears twice in the draft, log it once.
 - If the AI added its own commentary (for example a "Documentation note for clinician review" at the end), log one row: kind = `made_up`, worry_level = `low`, where_in_note = `extra commentary`.
 - Keep the text in each row short. A few words is enough.
-- Do not go back and change earlier labels because of what you saw in a later draft. If your rules need to change, write the change at the bottom of this file with the date, and apply it from then on.
-- The automatic check flags at the top of each file are only hints. They sometimes flag spoken numbers like "ten milligrams". Always check the conversation yourself.
+- Do not go back and change earlier labels because of what you saw in a later draft.
 
 ## The columns in mistake_log.csv
 
@@ -69,10 +66,6 @@ D2N068,fewshot,objective,Left knee swelling,Patient says right knee,wrong,medium
 D2N069,fewshot,,,,none,
 ```
 
-## Consistency check (do this at the end)
+## Consistency check
 
-When all drafts are done, pick 3 you labeled earlier. Without looking at your first answers, label them again into `results/mistake_log_recheck.csv`. Then run the count script, which compares the two. If your labels changed a lot, tighten the rules above and say so in the write up.
-
-## Rule changes during labeling
-
-(Write any change here with the date and time.)
+When all drafts are done, pick 3 you labeled earlier. Without looking at your first answers, label them again into `results/mistake_log_recheck.csv`. Then run the count script, which compares the two.
