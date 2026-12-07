@@ -4,6 +4,8 @@ An AI tool that reads a doctor and patient conversation and writes a draft SOAP 
 
 This is a draft for a doctor to review, never a replacement for one.
 
+Demo: https://gsnsamhita.github.io/clinical-documentation-assistant/
+
 ## What I did
 
 - I used an existing AI model through the Anthropic API and tested different prompts.
